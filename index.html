@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>STASH / 83 · 27 nov 2026</title>
+  <title>STASH / 84 · 30 nov 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -17,12 +17,13 @@
 <body>
   <div class="shell">
     <div class="hud">
-      <span>GRU / <b>sex</b></span>
+      <span>GRU / <b>seg</b></span>
       <span>signal · stash</span>
       <label class="ed-nav">
         <span>ed.</span>
         <select data-editions aria-label="Edição">
-            <option value="2026-11-27" selected>83 · 27 nov 2026</option>
+            <option value="2026-11-30" selected>84 · 30 nov 2026</option>
+            <option value="2026-11-27">83 · 27 nov 2026</option>
             <option value="2026-11-26">82 · 26 nov 2026</option>
             <option value="2026-11-25">81 · 25 nov 2026</option>
             <option value="2026-11-24">80 · 24 nov 2026</option>
@@ -109,17 +110,17 @@
       </label>
       <a class="arquivo" href="./arquivo.html">arquivo</a>
       <a class="arquivo" href="./assinar/">assinar</a>
-      <span>2026.11.27 · 83</span>
+      <span>2026.11.30 · 84</span>
     </div>
 
     <header class="mast">
-      <div class="issue">83</div>
+      <div class="issue">84</div>
       <div class="wordmark">Stash</div>
       <div class="meta">Clovis Teixeira<br>bookmarks do X</div>
     </header>
     <section class="autoria" aria-label="Sobre o STASH">
       <a class="autoria-photo" href="https://x.com/clovistx" target="_blank" rel="noopener" aria-label="Perfil de @clovistx no X">
-        <img src="2026-11-27/img/clovis.jpg" width="96" height="96" alt="Foto de perfil de Clovis Teixeira (@clovistx) no X" />
+        <img src="2026-11-30/img/clovis.jpg" width="96" height="96" alt="Foto de perfil de Clovis Teixeira (@clovistx) no X" />
       </a>
       <div class="autoria-body">
         <span class="autoria-kicker">curadoria · conteúdo do X</span>
@@ -137,128 +138,208 @@
         <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/></svg>
       </button>
       <div class="listen-text">
-        <span class="listen-kicker"><i class="listen-dot" aria-hidden="true"></i><span data-listen-state>Ouça a edição</span> · 2:01</span>
+        <span class="listen-kicker"><i class="listen-dot" aria-hidden="true"></i><span data-listen-state>Ouça a edição</span> · 2:21</span>
         <span class="listen-title">Um papo rápido sobre as notícias de hoje</span>
       </div>
-      <div class="listen-wave" role="slider" tabindex="0" aria-label="Posição do áudio" aria-valuemin="0" aria-valuemax="121" aria-valuenow="0" aria-valuetext="0:00 de 2:01" data-listen-wave>
+      <div class="listen-wave" role="slider" tabindex="0" aria-label="Posição do áudio" aria-valuemin="0" aria-valuemax="141" aria-valuenow="0" aria-valuetext="0:00 de 2:21" data-listen-wave>
         <div class="bars" aria-hidden="true"></div>
         <div class="bars played" aria-hidden="true"></div>
       </div>
-      <div class="listen-time"><span data-listen-cur>0:00</span><span class="sep">/</span><span data-listen-dur>2:01</span></div>
-      <audio preload="metadata" src="2026-11-27/audio/stash-colega.mp3" data-listen-audio></audio>
+      <div class="listen-time"><span data-listen-cur>0:00</span><span class="sep">/</span><span data-listen-dur>2:21</span></div>
+      <audio preload="metadata" src="2026-11-30/audio/stash-colega.mp3" data-listen-audio></audio>
     </section>
     <section class="lede">
       <article class="lead">
-        <div class="kicker">capa · segurança · 1Password · VaultWarden · @AkitaOnRails · @gregosuri</div>
-        <h2>A 1Password foi invadida pelo GitHub de um funcionário, e o Akita aproveitou para defender o cofre de senhas em casa</h2>
-        <p class="deck">Os cofres dos clientes ficaram intactos, segundo a empresa, mas o atacante levou nomes, e-mails e metadados de contas, copiou source code privado e chegou ao CI/CD. O incidente reacendeu a velha discussão sobre confiar todas as senhas a um único fornecedor.</p>
-        <p class="byline">Posts de 25 e 26 de novembro (horário de Brasília) · @AkitaOnRails, citando @gregosuri · o post do Akita passou de 1.500 curtidas</p>
-        <p>Segundo o comunicado que a 1Password publicou em 25 de novembro, a investigação começou no dia 19, quando a empresa encontrou sinais de que alguém havia tomado a conta corporativa de GitHub de um funcionário. Com esse acesso, o atacante leu source code, empurrou código malicioso para serviços de backend e, por meio dele, baixou registros administrativos de uma parte dos clientes: nomes, e-mails de login, identificadores de conta, datas de criação e do último acesso, chaves públicas, parâmetros do protocolo SRP e tokens presentes em links de convite, provisionamento e recuperação de conta.</p>
-        <p>A empresa insiste no que não foi tocado: os cofres, os itens dentro deles, as chaves que os protegem, as recovery keys e os apps. A senha mestra e a Secret Key nunca ficam nos servidores da 1Password, e é esse desenho que segura o estrago. Ainda assim, o atacante copiou repositórios privados e entrou no CI/CD, onde ficam secrets de infraestrutura; todas as credenciais possivelmente expostas foram rotacionadas, e o código enviado por e-mail nos fluxos de convite e recuperação passou de seis dígitos para dez caracteres alfanuméricos. Um relatório de causa raiz deve sair nas próximas semanas.</p>
-        <p>O usuário @gregosuri resumiu o mal-estar de muita gente: mesmo sem cofre vazado, a confiança numa empresa que deveria ter o padrão mais alto de segurança saiu abalada. Fabio Akita (@AkitaOnRails) citou o post para parabenizar quem seguiu o conselho dele e mantém um gerenciador auto-hospedado, como o VaultWarden, a implementação em Rust compatível com os clientes do Bitwarden. Para ele, guardar todas as senhas num único lugar, confiando num terceiro, é um ponto único de falha grande demais para ignorar.</p>
-        <p>O argumento tem contrapartida, porque auto-hospedar transfere para você o patch, o backup e a exposição do servidor. O recado prático vale para os dois lados: quem usa a 1Password não precisa trocar nada, segundo a empresa, mas deve desconfiar de qualquer e-mail, SMS ou ligação inesperada sobre convite ou recuperação de conta, que é exatamente o tipo de phishing que um vazamento de nomes e e-mails alimenta.</p>
-        <p class="cta"><a href="https://1password.com/blog/update-on-nov-2026-security-incident">comunicado da 1Password</a> · <a href="https://x.com/AkitaOnRails/status/2125964337411932294">post do @AkitaOnRails</a> · <a href="https://x.com/gregosuri/status/2125641941903921380">post do @gregosuri</a> · <a href="https://github.com/dani-garcia/vaultwarden">VaultWarden no GitHub</a> · <a href="https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/">cobertura do TechCrunch</a></p>
+        <div class="kicker">capa · edição do fim de semana · IA local · Mac mini M5 Pro · Darkbloom · @pratikg</div>
+        <h2>Um Mac mini fez em casa o trabalho de US$ 79 por mês em assinaturas de IA, e gastou menos de um centavo de energia</h2>
+        <p class="deck">Esta é a edição do fim de semana: tudo o que você salvou desde a sexta à noite, passando pelo sábado e pelo domingo. E o post que mais rendeu foi o teste de Pratik Gandhi, que colocou um Mac mini M5 Pro de 64 GB para transcrever, programar, ler documentos, gerar voz e desenhar imagens sem nenhuma API paga.</p>
+        <p class="byline">Post de 29 de novembro, à 0h04 (horário de Brasília) · @pratikg · mais de 4 minutos de vídeo com tudo medido</p>
+        <p>“Eu não esperava que um Mac mini fizesse isso”, abriu @pratikg. A lista é longa para uma máquina do tamanho de um livro: transcreveu um áudio de cerca de 40 minutos em 42 segundos, pôs um coding agent para construir três apps que passaram em 27 de 27 testes, respondeu certo seis perguntas sobre fotos e seis sobre páginas de documentos, gerou 6,7 minutos de narração em 17 segundos, desenhou dez imagens de 1024 pixels a 7,7 segundos cada e completou oito tarefas de escrita a 46 tokens por segundo. Tudo isso enquanto o Darkbloom rodava ao lado e chegava a ocupar 62% da memória.</p>
+        <p>A conta que ele faz é a que interessa: os mesmos serviços, contratados como assinaturas, somariam US$ 78,99 por mês, e o painel final do vídeo compara 2,3 Wh de energia em uma rodada de cinco dos jobs com US$ 23,74 mensais em planos a preço de tabela. O stack é quase todo open source e quase todo conhecido de quem lê o STASH: TensorFold, mlx-serve, mlx-audio e mlx-vlm, mflux e o harness pi, com Whisper, Kokoro, Inkling 2 Mini, Qwen3.8 e FLUX.2 klein como modelos.</p>
+        <p>Vale ler os números com o cuidado de sempre, porque são de um único entusiasta, numa máquina de 64 GB e com tarefas escolhidas por ele. Mesmo assim, o vídeo funciona como receita: cada ferramenta da lista é instalável hoje, e dá para repetir um job de cada vez no seu hardware antes de cancelar qualquer assinatura. “A IA local e open source precisa vencer”, fechou ele.</p>
+        <p class="cta"><a href="https://x.com/pratikg/status/2126874928322650622">post do @pratikg</a> · <a href="https://github.com/ddalcu/mlx-serve">mlx-serve</a> · <a href="https://github.com/Blaizzy/mlx-audio">mlx-audio</a> · <a href="https://github.com/filipstrand/mflux">mflux</a></p>
       </article>
       <div>
         <figure>
-          <img src="2026-11-27/img/capa-1password.jpg" alt="Ilustração com o logotipo da 1Password em azul-claro, numa placa em forma de fechadura sobre fundo azul-marinho" />
-          <figcaption>A marca da 1Password na ilustração que o The Verge usou na cobertura do incidente.</figcaption>
+          <img src="2026-11-30/img/capa-macmini-imagens.jpg" alt="Painel do vídeo de Pratik Gandhi com terminal à esquerda e uma grade de dez imagens geradas localmente com o FLUX.2 klein, entre elas paisagens, comida e o retrato de um senhor" />
+          <figcaption>A etapa de imagens: dez imagens de 1024 pixels geradas no Mac mini, a 7,7 segundos cada.</figcaption>
         </figure>
         <figure>
-          <img class="card" src="2026-11-27/img/vaultwarden-card.jpg" alt="Card do GitHub do repositório dani-garcia/vaultwarden: Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs, com 221 contribuidores, 3 mil discussões e 72 mil estrelas" />
-          <figcaption>O VaultWarden, servidor em Rust compatível com o Bitwarden, tem 72 mil estrelas no GitHub.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <div class="sec">
-      <span class="idx">02</span>
-      <h2>Inkling 2 Mini, semana dois</h2>
-      <span class="kicker">MLX-Serve novo, Strata em GPU de 4 GiB e o placar contra o Sonnet</span>
-    </div>
-
-    <section class="lede-grid">
-      <article class="story">
-        <div class="kicker">modelos locais · Inkling 2 Mini · MLX-Serve · Strata · exo · Ollama · @ddalcu · @mikan_919_main · @thinkymachines</div>
-        <h3><a href="https://x.com/ddalcu/status/2126119551980949820">O Inkling 2 Mini ganhou MLX-Serve novo, pack para placas de 4 GiB e um placar contra o Claude Sonnet 5.5</a></h3>
-        <p>Um dia depois de virar capa do STASH, o Inkling 2 Mini voltou com mais três bookmarks. Na noite de quinta, @ddalcu publicou o MLX-Serve v26.11.4, que roda o modelo direto do checkpoint original, de um pack do mlx-lm ou do oMLX, com leitura de imagens, o draft head que vem com ele e o drafter DFlash2 conferindo uma pequena árvore de continuações por passada. As notas falam em decode de 10% a 13% mais rápido, leitura de prompt cerca de 20% mais rápida do M1 ao M4 e sessões longas de agente que retomam de onde pararam: no Gemma 4 26B com 80K tokens, o tempo até o primeiro token caiu de 20 para 2 segundos. Para o autor, o Inkling já supera o Qwen 27B, sobretudo quando se explora a janela de 1M de contexto.</p>
-        <p>Na outra ponta do hardware, o usuário japonês @mikan_919_main salvou o Inkling-2-Mini-Strata, pack do motor Strata que roda o modelo em placas de vídeo a partir de 4 GiB, deixando na RAM do sistema os experts que não cabem na GPU. Há versões feitas para 12, 16 e 24 GiB, e a de 24 GiB, segundo a página no Hugging Face, bateu com o original em todos os testes. “Não consigo entender como isso existe. Que compressão é essa?”, escreveu ele, num post que passou de 700 curtidas.</p>
-        <p>Já a Thinking Machines destacou o trabalho da exo: num Mac Studio M5 Ultra, o Inkling 2 Mini chega a 210 tok/s de decode e constrói um app nativo de clima 1,8 vez mais rápido e 11 vezes mais barato que o Claude Sonnet 5.5, a preços de API. No vídeo, o placar final marca 8min37s e US$ 0,20 contra 15min54s e US$ 2,22. Para quem quer só experimentar, o Ollama tem suporte desde o primeiro dia: basta rodar <code>ollama run inkling-2-mini</code> e apontar o seu harness favorito para ele.</p>
-        <p class="cta"><a href="https://github.com/ddalcu/mlx-serve/releases/tag/v26.11.4">release v26.11.4</a> · <a href="https://x.com/ddalcu/status/2126119551980949820">post do @ddalcu</a> · <a href="https://huggingface.co/strata-engine/Inkling-2-Mini-Strata">Inkling-2-Mini-Strata</a> · <a href="https://x.com/mikan_919_main/status/2125901184938684800">post do @mikan_919_main</a> · <a href="https://x.com/thinkymachines/status/2125691649888334056">post da @thinkymachines</a> · <a href="https://x.com/exolabs/status/2123953913342935486">vídeo da @exolabs</a></p>
-      </article>
-      <div>
-        <figure>
-          <img src="2026-11-27/img/mlx-serve-m5u.jpg" alt="Painel escuro de benchmarks do MLX-Serve num M5 Ultra de 80 núcleos e 256 GB, com tabelas no topo e gráficos de linhas e de barras coloridas abaixo" />
-          <figcaption>O painel de benchmarks que acompanha o anúncio da v26.11.4, rodado num M5 Ultra de 256 GB.</figcaption>
-        </figure>
-        <figure>
-          <img style="object-fit: contain; background: #0b0b0d" src="2026-11-27/img/inkling-exo-placar.jpg" alt="Placar final do vídeo da exo em fundo escuro: Inkling 2 Mini no M5 Ultra com 8:37 e US$ 0,20, ao lado de Claude Sonnet 5.5 com 15:54 e US$ 2,22" />
-          <figcaption>O placar final da exo: 8min37s e US$ 0,20 para o Inkling, 15min54s e US$ 2,22 para o Sonnet 5.5.</figcaption>
-        </figure>
-        <figure>
-          <img src="2026-11-27/img/inkling-ollama-2048.jpg" alt="Frame do vídeo do Ollama: duas janelas com um jogo 2048 em tons de bege e laranja e, abaixo, um terminal com o modelo inkling-2-mini" />
-          <figcaption>Um frame do vídeo do Ollama, com um clone de 2048 ao lado do terminal rodando o inkling-2-mini.</figcaption>
+          <img style="object-fit: contain; background: #000" src="2026-11-30/img/capa-macmini-conta.jpg" alt="Painel final do vídeo comparando o Mac mini, com 2,3 Wh de energia na máquina inteira, e a pilha de planos de IA, com US$ 23,74 por mês a preço de tabela" />
+          <figcaption>O placar do fim do vídeo: 2,3 Wh no Mac mini contra US$ 23,74 por mês em planos, numa rodada de cinco jobs.</figcaption>
         </figure>
       </div>
     </section>
 
     <div class="pair gallery">
       <figure>
-        <img src="2026-11-27/img/inkling-exo-clima.jpg" alt="Frame do vídeo da exo com dois painéis lado a lado: Inkling 2 Mini já concluído em 8:37 por US$ 0,20 e Claude Sonnet 5.5 ainda em 14:20 por US$ 1,84, com os apps de clima gerados abaixo" />
-        <figcaption>Os dois apps de clima lado a lado: o Inkling já tinha terminado enquanto o Sonnet seguia trabalhando.</figcaption>
+        <img src="2026-11-30/img/capa-macmini-voz.jpg" alt="Painel do vídeo com a forma de onda dourada de uma narração e o texto 6.7 min of narration made in 17 s" />
+        <figcaption>A narração de 6,7 minutos saiu do Kokoro em 17 segundos.</figcaption>
       </figure>
       <figure>
-        <img src="2026-11-27/img/inkling-strata.jpg" alt="Card do Hugging Face do repositório strata-engine/Inkling-2-Mini-Strata, em fundo degradê azul e laranja" />
-        <figcaption>O pack do Strata no Hugging Face, com versões para placas de 12, 16 e 24 GiB.</figcaption>
+        <img src="2026-11-30/img/capa-macmini-transcricao.jpg" alt="Painel do vídeo com o terminal de transcrição à esquerda e o texto transcrito de Alice no País das Maravilhas à direita" />
+        <figcaption>A transcrição de cerca de 40 minutos de áudio, feita com Whisper em 42 segundos.</figcaption>
+      </figure>
+    </div>
+
+    <div class="sec">
+      <span class="idx">02</span>
+      <h2>Inkling 2 Mini, semana três</h2>
+      <span class="kicker">152 tok/s sem MLX e oito sessões de código numa noite</span>
+    </div>
+
+    <section class="lede-grid">
+      <article class="story">
+        <div class="kicker">modelos locais · Inkling 2 Mini · nanoattention · MLX-Serve · pi · @rachpradhan · @ddalcu</div>
+        <h3><a href="https://x.com/rachpradhan/status/2127299710579027989">O nanoattention levou o Inkling 2 Mini a 152 tok/s sem Python nem MLX, e o MLX-Serve tocou oito sessões de código numa noite</a></h3>
+        <p>O modelo que dominou a semana passada continuou no seu feed no fim de semana. Na madrugada desta segunda, o desenvolvedor Rach (@rachpradhan) lançou o nanoattention v0.3.4, um runtime escrito em Zig e Metal que roda o Inkling 2 Mini a 152,2 tok/s num M3 Ultra, com saída idêntica token a token à geração greedy de referência. No mesmo Mac, o MLX sem drafting faz 29,5 tok/s e o Splash 1.7.4 com DFlash 2 chega a 147,9; o ganho desde a v0.3.2 é de 1,41 vez, com 129,8 tok/s em código com 4K de contexto e 92,4 tok/s em 32K.</p>
+        <p>O que mais chama a atenção é o método. Rach buscou 36 configurações de kernel com MAP-Elites e manteve só as que davam resultado bit a bit igual, trocou os pesos do drafter para Q8 e cortou de duas para uma a espera da GPU em cada ciclo de speculative decoding. A segurança do ring buffer foi provada em Lean 4, com 83 contratos. O projeto está no GitHub como justrach/nanoattention.</p>
+        <p>Já @ddalcu, autor do MLX-Serve, mostrou o que o modelo faz quando ninguém está olhando: deixou oito sessões de código rodando em paralelo durante a noite, todas com o harness pi apontado para uma única instância do MLX-Serve, e acordou com oito jogos prontos, incluindo um oceano e uma cidade neon em Three.js. É um bom contraponto aos benchmarks de tok/s, porque mostra throughput de trabalho de verdade, várias sessões dividindo o mesmo servidor.</p>
+        <p class="cta"><a href="https://x.com/rachpradhan/status/2127299710579027989">post do @rachpradhan</a> · <a href="https://github.com/justrach/nanoattention">nanoattention no GitHub</a> · <a href="https://x.com/ddalcu/status/2126331169893679236">post do @ddalcu</a> · <a href="https://mlxserve.com">mlxserve.com</a></p>
+      </article>
+      <div>
+        <figure>
+          <img src="2026-11-30/img/nanoattention-card.jpg" alt="Card do nanoattention v0.3.4 em fundo bege com um notebook aberto e os números 5,16 vezes mais rápido que o MLX, 1,10 a 1,13 vez sobre o Splash, 92,37 tok/s em 32K e 6/6 de paridade exata" />
+          <figcaption>O resumo do lançamento: 5,16 vezes o MLX puro e paridade exata em seis de seis prompts.</figcaption>
+        </figure>
+        <figure>
+          <img style="object-fit: contain; background: #f3f0e8" src="2026-11-30/img/nanoattention-grafico.jpg" alt="Gráfico de barras do nanoattention: 29,5 tok/s no MLX sem drafting, 64,02, 107,90, 147,88, 149,84 e 152,21 tok/s nas versões seguintes, com destaque para 5,16 vezes sobre o MLX" />
+          <figcaption>A escada de desempenho no M3 Ultra, de 29,5 tok/s no MLX puro até 152,2 tok/s na v0.3.4.</figcaption>
+        </figure>
+        <figure>
+          <img src="2026-11-30/img/mlxserve-texturas.jpg" alt="Grade de texturas geradas pelo Inkling 2 Mini, com céus ao pôr do sol, tijolos, madeira e um túnel iluminado, e a legenda It even painted its own textures. Locally." />
+          <figcaption>No vídeo do @ddalcu, o modelo pintou as próprias texturas dos jogos, localmente.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="pair gallery">
+      <figure>
+        <img src="2026-11-30/img/mlxserve-oceano.jpg" alt="Cena em Three.js de um oceano ao pôr do sol com uma rocha e um farol no horizonte e a legenda Inkling also wrote this ocean. Three.js, real time." />
+        <figcaption>Um dos oito jogos da noite: um oceano em Three.js, escrito pelo próprio Inkling 2 Mini.</figcaption>
+      </figure>
+      <figure>
+        <img src="2026-11-30/img/mlxserve-oito-jogos.jpg" alt="Mosaico com os oito jogos gerados durante a noite: um vilarejo, um corredor de tijolos, um lago, uma corrida de carros, uma cidade noturna e um avião sobre o campo" />
+        <figcaption>O mosaico dos oito jogos que saíram da mesma instância do MLX-Serve durante a noite.</figcaption>
       </figure>
     </div>
 
     <div class="sec">
       <span class="idx">03</span>
+      <h2>Agentes que mostram o trabalho</h2>
+      <span class="kicker">significado para o SQL e teste que precisa pegar o bug</span>
+    </div>
+
+    <section class="lede-grid">
+      <article class="story">
+        <div class="kicker">agentes · dados · testes · NVIDIA · Auto Ontology · 100x Engineer Skill · @techNmak · @jurlycat</div>
+        <h3><a href="https://x.com/techNmak/status/2126340380950229228">A NVIDIA abriu uma ontologia para o agente entender o banco antes de escrever SQL, e um skill exige que cada teste pegue um bug plantado</a></h3>
+        <p>Dois bookmarks do fim de semana atacam o mesmo problema: agente que entrega algo plausível e errado. O primeiro é o Auto Ontology, que a NVIDIA publicou sob licença Apache-2.0 e que já passa de 18 mil estrelas no GitHub. Ele lê os metadados do banco e monta um knowledge graph semântico que liga conceitos de negócio a tabelas e colunas, registra os joins válidos, transforma métricas em cálculos SQL reutilizáveis e guarda definições, sinônimos e lineage revisados por humanos. Quando alguém pergunta qual foi a receita do último trimestre, o agente busca esse contexto antes de gerar a query e devolve também os passos de execução.</p>
+        <p>Como @techNmak lembrou, um LLM pode escrever SQL perfeitamente válido e ainda calcular o número errado, porque não sabe qual das cinco colunas de receita é a oficial. A ontologia fica exposta por MCP, CLI e API, então agentes diferentes podem usar as mesmas definições, o que interessa a qualquer time que já tentou pôr um chat em cima de um data warehouse.</p>
+        <p>O segundo é o 100x Engineer Skill, apresentado por @jurlycat: um skill open source para Claude Code, Cursor e Codex, inspirado no pstack de Lauren Tan, que planeja, implementa, roda os testes e chama um segundo modelo para revisar. A regra central é simples e fácil de copiar: cada check só conta depois de pegar um bug plantado de propósito, e o resultado expira se o código coberto mudar. Uma execução completa pode levar horas, mas a lição cabe em qualquer pipeline hoje: rode o teste contra a versão que ainda tem o bug.</p>
+        <p class="cta"><a href="https://github.com/NVIDIA/auto-ontology">NVIDIA/auto-ontology</a> · <a href="https://x.com/techNmak/status/2126340380950229228">post do @techNmak</a> · <a href="https://x.com/jurlycat/status/2127014639443771725">post do @jurlycat</a></p>
+      </article>
+      <div>
+        <figure>
+          <img style="object-position: center top" src="2026-11-30/img/auto-ontology.jpg" alt="Captura do repositório NVIDIA/auto-ontology no GitHub, com a descrição do projeto e a lista de recursos para agentes de dados" />
+          <figcaption>O README do Auto Ontology, que liga conceitos de negócio a tabelas, joins e métricas.</figcaption>
+        </figure>
+        <figure>
+          <img style="object-position: center top" src="2026-11-30/img/skill-100x.jpg" alt="Página do 100x Engineer Skill com uma máscara em pixel art, selos de skill mais popular de novembro de 2026 e o lema No more almost works agentic coding" />
+          <figcaption>O 100x Engineer Skill promete acabar com o código de agente que “quase funciona”.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="sec">
+      <span class="idx">04</span>
       <h2>Radar</h2>
-      <span class="kicker">uma quantization aberta que mira o MLX de 4 bits</span>
+      <span class="kicker">build sem daemon, NFS-e por MCP e o resto do fim de semana</span>
     </div>
     <div class="classifieds radar2">
       <div class="ad span2">
-        <div class="kicker">quantization · TensorFold · TFQ3 · @LazyLocalLLM · @ashxhart</div>
-        <figure><img style="object-position: left center" src="2026-11-27/img/radar-tfq.jpg" alt="Banner do TFQ, TensorFold Native Quantisation, com o texto Data-free, 3/4/5-bit, Apple silicon, ao lado de uma superfície ondulada em cores neon sobre fundo preto" /></figure>
-        <h3>O TensorFold abriu o TFQ3, uma quantization sem calibração que promete bater o MLX de 4 bits</h3>
-        <p>@ashxhart abriu o código do TFQ, a quantization nativa do TensorFold, e @LazyLocalLLM reuniu os números: o GLM-5.3-Flash, um MoE de 288 experts, cai de 320 GB em FP8 para 130 GiB com perplexidade melhor que a do MLX 4-bit, e o Qwen3.8-Flash-Next vai de 189 GiB para 79 GiB, empatando com a referência de 8 bits. O Qwen3.8-27B fica em 13,2 GiB, com KL divergence 31% menor que a do MLX 4-bit, e carrega em 0,2 segundo.</p>
-        <p>O apelo é dispensar dados de calibração e usar o mesmo checkpoint, sem modificação, no Apple Silicon e em CUDA. Os números ainda vêm do próprio autor e de quem o divulgou, então vale esperar comparações independentes antes de trocar o seu pipeline de quantization.</p>
-        <p class="cta"><a href="https://x.com/LazyLocalLLM/status/2125645962672849007">post do @LazyLocalLLM</a> · <a href="https://x.com/ashxhart/status/2125389504966258962">post do @ashxhart</a> · <a href="https://github.com/ashhart/TFQ">repositório TFQ</a></p>
+        <div class="kicker">containers · Kiri Forge · Kiri 0.3.0 · @libracoder</div>
+        <figure><img style="object-fit: contain; background: #0b0b0d" src="2026-11-30/img/radar-kiri.jpg" alt="Banner do Kiri em fundo escuro com o título The modern container runtime e o texto Docker containers on Mac, Windows and Linux with one small daemon" /></figure>
+        <h3>O Kiri ganhou o Forge, um image builder que troca o docker buildx sem mudar o Dockerfile</h3>
+        <p>@libracoder lançou no domingo o Kiri Forge, o builder de imagens do Kiri, runtime de containers que passou de 14 mil estrelas no GitHub em menos de um mês. A promessa é ser drop-in para o docker buildx, com os mesmos Dockerfiles, as mesmas flags e a mesma imagem, sendo até 10 vezes mais rápido que o BuildKit no primeiro build, 19 vezes depois de editar um arquivo e 30 vezes quando nada mudou.</p>
+        <p>É um binário só, sem daemon, escrito em Rust e com cache de build indexado por conteúdo. Já vem dentro do Kiri 0.3.0: basta rodar <code>kiri build .</code> ou trocar o <code>docker build</code> pelo Forge nas configurações.</p>
+        <p class="cta"><a href="https://x.com/libracoder/status/2127197182201585865">post do @libracoder</a> · <a href="https://github.com/libracoder/kiri-forge">kiri-forge no GitHub</a> · <a href="https://runkiri.com/forge">runkiri.com/forge</a></p>
+      </div>
+      <div class="ad">
+        <div class="kicker">open source · NFS-e · MCP · Corvo · @pedro_htech</div>
+        <figure><img style="object-fit: contain; background: #fff" src="2026-11-30/img/radar-corvo.jpg" alt="Card do GitHub do repositório corvo-technology/corvo-nfse, the self-hosted Brazilian NFS-e API" /></figure>
+        <h3>A Corvo emite NFS-e de MEI e Simples por API e por um servidor MCP, rodando na sua máquina</h3>
+        <p>O projeto, divulgado por @pedro_htech, é open source sob AGPL-3.0 e, no modo self-hosted, não tem cobrança, crédito nem limite de plano. O servidor MCP é o detalhe que importa: dá para um agente emitir a nota sem passar por um painel, o que encaixa em qualquer automação de faturamento de quem é PJ.</p>
+        <p class="cta"><a href="https://x.com/pedro_htech/status/2126492968131412074">post do @pedro_htech</a> · <a href="https://github.com/corvo-technology/corvo-nfse">corvo-nfse no GitHub</a></p>
+      </div>
+      <div class="ad">
+        <div class="kicker">aprendizado · LLM Visualization · bbycroft.net · @neerajjj6785</div>
+        <figure><img style="object-position: left top" src="2026-11-30/img/radar-llm-viz.jpg" alt="Página do LLM Visualization com o índice de capítulos à esquerda e a visualização 3D do modelo nano-gpt, com blocos empilhados de camadas, à direita" /></figure>
+        <h3>A visualização em 3D que mostra um LLM por dentro, camada por camada</h3>
+        <p>O LLM Visualization, de Brendan Bycroft, percorre um nano-gpt inteiro no navegador, do embedding à saída, com cada multiplicação de matriz animada e explicada em capítulos. @neerajjj6785 recomendou com um “depois me agradece”, e o elogio procede: é a forma mais rápida de explicar attention para alguém do time sem abrir um paper.</p>
+        <p class="cta"><a href="https://bbycroft.net/llm">bbycroft.net/llm</a> · <a href="https://x.com/neerajjj6785/status/2126963725039231392">post do @neerajjj6785</a></p>
+      </div>
+      <div class="ad">
+        <div class="kicker">mercado · assinaturas de IA · @AdamHoltererer</div>
+        <figure><img style="object-fit: contain; background: #fff" src="2026-11-30/img/radar-assinaturas.jpg" alt="Gráfico desenhado à mão que cruza o preço mensal de dezenas de planos de IA com quantos dólares de API cada dólar compra; os planos do Claude ficam perto de 100 vezes, Google e ChatGPT entre 15 e 80 vezes, e Xiaomi MiMo e Tencent perto de 1 vez" /></figure>
+        <h3>Adam Holter atualizou o mapa de quanto cada assinatura de IA rende em dólares de API</h3>
+        <p>O gráfico cruza o preço mensal de dezenas de planos com quantos dólares de API cada dólar compra, usando o plano até o limite no modelo mais subsidiado. Os planos do Claude seguem no topo, perto de 100 vezes, o Google Ultra 20x encosta neles e Xiaomi MiMo e Tencent ficam praticamente no preço de API. É a continuação da conta que a ed. 80 trouxe, agora com dados de 28 de novembro.</p>
+        <p class="cta"><a href="https://x.com/AdamHoltererer/status/2126694786908229858">post do @AdamHoltererer</a></p>
+      </div>
+      <div class="ad">
+        <div class="kicker">agentes · Grok Bot · playbook · @Mahaximus_</div>
+        <figure><img style="object-fit: contain; background: #fbf7ee" src="2026-11-30/img/radar-grokbots.jpg" alt="Capa do artigo Grok Bot Playbook, com um rosto sorridente desenhado à mão e o texto em preto sobre fundo bege" /></figure>
+        <h3>Um playbook propõe um time de nove Grok Bots, cada um com um único trabalho</h3>
+        <p>No artigo, @Mahaximus_ defende que um bot faz-tudo fica lento e caro, e monta uma equipe com secretário, memória, radar, prazos, corte de contas, caça de renda, professor, turno da noite e um bot líder que distribui as tarefas, cada um com o prompt pronto. As regras comuns valem para qualquer agente: um dono por tarefa, arquivos em vez de histórico de chat e aprovação humana para tudo que envia, paga ou apaga.</p>
+        <p class="cta"><a href="https://x.com/Mahaximus_/status/2125600407682466187">artigo do @Mahaximus_</a></p>
+      </div>
+      <div class="ad">
+        <div class="kicker">carros · Tesla · Cybercab · @TeslaXplored</div>
+        <figure><img style="object-position: center 60%" src="2026-11-30/img/radar-cybercab.jpg" alt="Frame do vídeo do Instagram de Casey Neistat com um Tesla Cybercab dourado de duas portas estacionado numa rua arborizada" /></figure>
+        <h3>Casey Neistat andou de Cybercab e mostrou o robotáxi da Tesla para 2,7 milhões de seguidores</h3>
+        <p>O youtuber publicou no Instagram um vídeo dentro do carro de duas portas, sem volante nem pedais, e @TeslaXplored aposta que um vlog completo vem aí para os 12,7 milhões de inscritos dele. É um termômetro curioso de como o robotáxi está saindo da demonstração e entrando no conteúdo do dia a dia.</p>
+        <p class="cta"><a href="https://x.com/TeslaXplored/status/2126519235807420460">post do @TeslaXplored</a></p>
+      </div>
+      <div class="ad">
+        <div class="kicker">humor · Rust · @zainhas</div>
+        <figure><img style="object-position: center 88%" src="2026-11-30/img/radar-rowling-rust.jpg" alt="Montagem de humor com foto de J.K. Rowling, o logotipo do Rust e a manchete J.K. Rowling to rewrite all of Harry Potter books in Rust" /></figure>
+        <h3>E o meme do fim de semana: J.K. Rowling vai reescrever Harry Potter em Rust</h3>
+        <p>A manchete falsa que @zainhas compartilhou com um “no way” brinca com a mania de reescrever tudo em Rust, e chega no momento certo, numa edição com runtime em Zig e image builder em Rust. Ninguém vai precisar migrar Hogwarts, pode ficar tranquilo.</p>
+        <p class="cta"><a href="https://x.com/zainhas/status/2126134487197340083">post do @zainhas</a></p>
       </div>
     </div>
 
     <div class="sec">
-      <span class="idx">04</span>
+      <span class="idx">05</span>
       <h2>Hora do Hands-on</h2>
-      <span class="kicker">três testes de dez minutos · pra sexta</span>
+      <span class="kicker">três testes de dez minutos · pra começar a semana</span>
     </div>
 
     <div class="classifieds handson">
       <div class="ad">
-        <div class="kicker">teste 1 · VaultWarden</div>
-        <h3>Suba um VaultWarden de teste em Docker antes de decidir qualquer coisa</h3>
-        <p>Rode <code>docker run -d --name vaultwarden -v ./vw-data:/data -p 8080:80 vaultwarden/server:latest</code> numa máquina de casa ou numa VM e abra localhost:8080. Crie uma conta descartável, aponte a extensão do Bitwarden para esse servidor e anote o que daria trabalho no dia a dia: HTTPS, backup da pasta vw-data e acesso de fora de casa.</p>
+        <div class="kicker">teste 1 · mlx-whisper</div>
+        <h3>Repita o job de transcrição do Mac mini com um áudio seu</h3>
+        <p>Instale com <code>pip install mlx-whisper</code> e rode <code>mlx_whisper reuniao.mp3 --model mlx-community/whisper-large-v3-turbo</code> num áudio de uns 30 minutos, como a gravação de uma reunião. Cronometre o tempo total e compare com o que você paga hoje por transcrição, que é a forma mais barata de testar a tese do @pratikg.</p>
       </div>
       <div class="ad">
-        <div class="kicker">teste 2 · Ollama</div>
-        <h3>Rode o Inkling 2 Mini no Ollama e ligue no seu harness</h3>
-        <p>Atualize o Ollama, rode <code>ollama run inkling-2-mini</code> e faça uma pergunta curta para baixar o modelo. Depois aponte o seu harness de coding para a API local, em localhost:11434, peça uma tarefa pequena de verdade, como um script com testes, e cronometre o tempo até a entrega.</p>
+        <div class="kicker">teste 2 · bug plantado</div>
+        <h3>Prove que um teste escrito pelo seu agente pega o bug que deveria pegar</h3>
+        <p>Escolha um teste que o seu coding agent criou na semana passada, reverta a correção que ele cobre ou estrague de propósito uma linha da função e rode a suíte. Se o teste continuar verde, ele é decoração, e vale pedir ao agente que reescreva até ver vermelho na versão quebrada.</p>
       </div>
       <div class="ad">
-        <div class="kicker">teste 3 · MLX-Serve</div>
-        <h3>Meça o ganho de sessão longa no MLX-Serve v26.11.4</h3>
-        <p>Baixe a release v26.11.4 no GitHub do projeto, carregue o Inkling 2 Mini ou o Gemma 4 e mantenha uma conversa longa de agente. Anote o tempo até o primeiro token numa pergunta de follow-up e compare com a versão anterior, já que a release promete retomar a sessão sem reler a conversa inteira.</p>
+        <div class="kicker">teste 3 · Kiri Forge</div>
+        <h3>Meça o Kiri Forge contra o docker buildx num Dockerfile de verdade</h3>
+        <p>Com o Kiri 0.3.0 instalado, rode <code>kiri build .</code> num projeto seu e depois o mesmo build com <code>docker buildx build .</code>, anotando o tempo dos dois. Edite um arquivo do código, repita ambos e veja se o ganho de rebuild chega perto das 19 vezes prometidas.</p>
       </div>
     </div>
     <footer>
-      <span>ed. 83 · 27 nov 2026 · 5 bookmarks</span>
+      <span>ed. 84 · 30 nov 2026 · edição do fim de semana · 12 bookmarks</span>
       <a class="badge-x" href="https://x.com/clovistx" target="_blank" rel="noopener"><i aria-hidden="true"></i>bookmarks de <b>@clovistx</b></a>
       <label class="ed-nav">
         <span>ed.</span>
         <select data-editions aria-label="Edição">
-            <option value="2026-11-27" selected>83 · 27 nov 2026</option>
+            <option value="2026-11-30" selected>84 · 30 nov 2026</option>
+            <option value="2026-11-27">83 · 27 nov 2026</option>
             <option value="2026-11-26">82 · 26 nov 2026</option>
             <option value="2026-11-25">81 · 25 nov 2026</option>
             <option value="2026-11-24">80 · 24 nov 2026</option>
@@ -357,11 +438,11 @@
     var cur = root.querySelector("[data-listen-cur]");
     var dur = root.querySelector("[data-listen-dur]");
     var state = root.querySelector("[data-listen-state]");
-    var peaks = [93,65,75,76,84,82,67,77,79,70,89,85,82,89,82,64,77,67,82,71,81,89,69,84,78,74,67,89,77,90,72,77,88,66,89,82,70,85,90,70,87,81,86,83,100,90,90,83,75,92,79,69,70,95,77,86,63,83,81,69,82,89,73,68,84,82,92,77,64,90,86,79];
+    var peaks = [95,93,88,91,84,84,71,89,97,66,89,81,93,84,76,81,79,92,82,69,77,77,91,83,68,84,77,76,86,92,78,86,86,91,74,82,87,73,94,88,99,86,75,88,88,100,77,83,89,74,93,65,66,93,81,84,85,81,90,74,80,80,90,89,92,68,92,80,78,74,97,84];
     wave.querySelectorAll(".bars").forEach(function (el) {
       el.innerHTML = peaks.map(function (h) { return '<i style="height:' + h + '%"></i>'; }).join("");
     });
-    var total = 121.00;
+    var total = 140.83;
     function fmt(t) { t = Math.max(0, Math.floor(t)); return Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0"); }
     function fmtTotal(t) { t = Math.round(t); return Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0"); }
     function paint(t) {
