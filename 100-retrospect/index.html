@@ -135,15 +135,43 @@ footer .p{background:var(--gold);color:#0c0d10;border:1px solid var(--gold)}foot
 @media (max-width:760px){.item.final .when{padding-left:14px}.item.final .node{padding-top:0}}
 @media (max-width:760px){.item.final h3{font-size:8.8vw}.item.final .card .num{font-size:60px;bottom:6px}.item.final p{padding-right:64px}}
 </style>
+<style id="fx3d">
+#timeline-3d-canvas{position:fixed;inset:0;width:100%;height:100%;display:block;pointer-events:none;z-index:0}
+.shell{position:relative;z-index:1}
+.cover{background:#0c0d10;color:var(--ink);border-top:8px solid #FFD400;box-shadow:0 0 0 1px var(--line);isolation:isolate}
+.cover::after{background:repeating-linear-gradient(90deg,transparent 0 79px,#ffffff08 79px 80px);z-index:1}
+.cover::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 58% 95% at 80% 58%,rgba(12,13,16,.82),rgba(12,13,16,0) 74%)}
+#hero-3d-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;pointer-events:none}
+.cover-top,.cover-main,.cover-bot{z-index:2}
+.cover-top{color:#FFD400;border-bottom:1px solid #FFD400}
+.cover-main{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:32px;padding-top:26px}
+.hero-stage{position:relative;aspect-ratio:2.05/1;min-height:230px}
+.big100{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:0;font-size:clamp(120px,19vw,240px);color:#FFD400;opacity:0;transition:opacity .4s}
+.cover.no-webgl .big100{opacity:1}
+.cover h1{color:var(--ink)}
+.cover .sub{background:#FFD400;color:#0c0d10}
+.cover .deck{color:#c9c9c4}
+.cover-bot{border-top:1px solid var(--line);color:var(--mute)}
+@media (max-width:900px){
+ .cover-main{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:12px}
+ .hero-stage{aspect-ratio:2/1;min-height:0}
+ .cover::before{background:radial-gradient(ellipse 100% 60% at 50% 88%,rgba(12,13,16,.8),rgba(12,13,16,0) 75%)}
+ .big100{font-size:min(262px,33vw)}
+}
+@media (prefers-reduced-motion:reduce){.big100{transition:none}}
+</style>
+<noscript><style>.big100{opacity:1!important}#hero-3d-canvas,#timeline-3d-canvas{display:none}</style></noscript>
 </head>
 <body>
+<canvas id="timeline-3d-canvas" aria-hidden="true"></canvas>
 <div class="shell">
  <div class="topbar"><a class="back" href="../"><b>←</b> STASH</a><span class="spec">edição especial · 100</span></div>
 
  <section class="cover">
+  <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
   <div class="cover-top"><span>STASH · Edição especial</span><span>Retrospectiva</span><span>Clovis Teixeira · bookmarks do X</span></div>
   <div class="cover-main">
-   <div class="big100">100</div>
+   <div class="hero-stage" id="hero-stage" role="img" aria-label="100"><div class="big100" aria-hidden="true">100</div></div>
    <div>
     <h1>Cem edições<br>de STASH</h1>
     <span class="sub">100 edições · Setembro a Dezembro de 2026</span>
@@ -186,6 +214,8 @@ footer .p{background:var(--gold);color:#0c0d10;border:1px solid var(--gold)}foot
   <div class="btns"><a class="s" href="../">← Voltar ao STASH</a><a class="p" href="../assinar/">Assinar a newsletter</a></div>
  </footer>
 </div>
+<script type="module" src="js/retro3d.js"></script>
+<script>setTimeout(function(){var c=document.querySelector(".cover");if(c&&!c.classList.contains("has-3d"))c.classList.add("no-webgl")},8000)</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "600ff9f9f66a4d1caf36727797127821"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
