@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>STASH / 99 · 21 dez 2026</title>
+  <title>STASH / 100 · 22 dez 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=25" />
+  <link rel="stylesheet" href="styles.css?v=26" />
   <link rel="icon" href="/stash/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/stash/favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="/stash/apple-touch-icon.png" sizes="180x180" />
@@ -17,12 +17,13 @@
 <body>
   <div class="shell">
     <div class="hud">
-      <span>GRU / <b>seg</b></span>
+      <span>GRU / <b>ter</b></span>
       <span>signal · stash</span>
       <label class="ed-nav">
         <span>ed.</span>
         <select data-editions aria-label="Edição">
-            <option value="2026-12-21" selected>99 · 21 dez 2026</option>
+            <option value="2026-12-22" selected>100 · 22 dez 2026</option>
+            <option value="2026-12-21">99 · 21 dez 2026</option>
             <option value="2026-12-18">98 · 18 dez 2026</option>
             <option value="2026-12-17">97 · 17 dez 2026</option>
             <option value="2026-12-16">96 · 16 dez 2026</option>
@@ -125,18 +126,47 @@
       </label>
       <a class="arquivo" href="arquivo.html">arquivo</a>
       <a class="arquivo" href="assinar/">assinar</a>
-      <span>2026.12.21 · 99</span>
+      <span>2026.12.22 · 100</span>
     </div>
 
     <header class="mast">
-      <div class="issue">99</div>
+      <div class="issue">100</div>
       <div class="wordmark">Stash</div>
       <div class="meta">Clovis Teixeira<br>bookmarks do X</div>
     </header>
 
+<style>
+.retro-banner{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:36px;margin-top:24px;padding:26px 30px 26px 26px;background:#FFD400;color:#0c0d10;overflow:hidden;text-decoration:none}
+.retro-banner::before{content:"100";position:absolute;right:150px;top:-58px;font-family:Syne,sans-serif;font-weight:800;font-size:260px;letter-spacing:-.08em;line-height:1;color:#0c0d10;opacity:.07;pointer-events:none}
+.rb-seal{position:relative;width:118px;height:118px;border-radius:50%;background:#0c0d10;color:#FFD400;display:grid;place-items:center;text-align:center;box-shadow:0 0 0 4px #0c0d10,0 0 0 6px #FFD400,0 0 0 7px #0c0d10}
+.rb-seal b{display:block;font-family:Syne,sans-serif;font-weight:800;font-size:44px;line-height:.8;letter-spacing:-.07em}
+.rb-seal span{display:block;font-family:"IBM Plex Mono",monospace;font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;margin-top:6px}
+.rb-body{position:relative;min-width:0}
+.rb-kicker{display:inline-flex;align-items:center;gap:10px;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;background:#0c0d10;color:#FFD400;padding:5px 10px}
+.rb-kicker i{width:6px;height:6px;border-radius:50%;background:#FFD400;display:block}
+.rb-title{font-family:Syne,sans-serif;font-weight:800;font-size:38px;line-height:1;letter-spacing:-.045em;margin-top:12px;max-width:17em}
+.rb-line{font-size:15.5px;line-height:1.45;margin-top:10px;max-width:50ch;color:#1b1c20}
+.rb-meta{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-top:12px;color:#3a3200}
+.rb-cta{position:relative;display:inline-flex;align-items:center;gap:12px;white-space:nowrap;padding:16px 22px;background:#0c0d10;color:#FFD400;font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;border:1px solid #0c0d10}
+.rb-cta svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+@media (max-width:900px){.retro-banner{grid-template-columns:auto minmax(0,1fr);gap:20px 22px;padding:22px 20px}.rb-cta{grid-column:1/-1;justify-content:center}.rb-title{font-size:30px}}
+@media (max-width:560px){.retro-banner{grid-template-columns:1fr}.rb-seal{width:92px;height:92px}.rb-seal b{font-size:34px}.rb-title{font-size:27px}.retro-banner::before{right:-20px;font-size:200px}}
+</style>
+
+    <a class="retro-banner" href="100-retrospect/" aria-label="Explorar a retrospectiva das cem edições do STASH">
+      <div class="rb-seal"><div><b>100</b><span>edições</span></div></div>
+      <div class="rb-body">
+        <span class="rb-kicker"><i></i>Edição especial · 100 edições</span>
+        <h2 class="rb-title">Cem edições, uma retrospectiva.</h2>
+        <p class="rb-line">De setembro a dezembro de 2026: os 14 marcos que mais mexeram com IA, ferramentas e o mundo, nos seus bookmarks, em linha do tempo e vídeo.</p>
+        <div class="rb-meta">Linha do tempo · 14 marcos · vídeo 1:32</div>
+      </div>
+      <span class="rb-cta">Explorar a retrospectiva <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </a>
+
     <section class="autoria" aria-label="Sobre o STASH">
       <a class="autoria-photo" href="https://x.com/clovistx" target="_blank" rel="noopener" aria-label="Perfil de @clovistx no X">
-        <img src="2026-12-21/img/clovis.jpg" width="96" height="96" alt="Foto de perfil de Clovis Teixeira (@clovistx) no X" />
+        <img src="2026-12-22/img/clovis.jpg" width="96" height="96" alt="Foto de perfil de Clovis Teixeira (@clovistx) no X" />
       </a>
       <div class="autoria-body">
         <span class="autoria-kicker">curadoria · conteúdo do X</span>
@@ -155,170 +185,140 @@
         <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/></svg>
       </button>
       <div class="listen-text">
-        <span class="listen-kicker"><i class="listen-dot" aria-hidden="true"></i><span data-listen-state>Ouça a edição</span> · 2:50</span>
-        <span class="listen-title">Um papo rápido sobre o que você salvou no fim de semana</span>
+        <span class="listen-kicker"><i class="listen-dot" aria-hidden="true"></i><span data-listen-state>Ouça a edição</span> · 2:13</span>
+        <span class="listen-title">Um papo rápido sobre as notícias de hoje</span>
       </div>
-      <div class="listen-wave" role="slider" tabindex="0" aria-label="Posição do áudio" aria-valuemin="0" aria-valuemax="170" aria-valuenow="0" aria-valuetext="0:00 de 2:50" data-listen-wave>
+      <div class="listen-wave" role="slider" tabindex="0" aria-label="Posição do áudio" aria-valuemin="0" aria-valuemax="133" aria-valuenow="0" aria-valuetext="0:00 de 2:13" data-listen-wave>
         <div class="bars" aria-hidden="true"></div>
         <div class="bars played" aria-hidden="true"></div>
       </div>
-      <div class="listen-time"><span data-listen-cur>0:00</span><span class="sep">/</span><span data-listen-dur>2:50</span></div>
-      <audio preload="metadata" src="2026-12-21/audio/stash-colega.mp3" data-listen-audio></audio>
+      <div class="listen-time"><span data-listen-cur>0:00</span><span class="sep">/</span><span data-listen-dur>2:13</span></div>
+      <audio preload="metadata" src="2026-12-22/audio/stash-colega.mp3" data-listen-audio></audio>
     </section>
 
     <section class="lede">
       <article class="lead">
-        <div class="kicker">capa · edição do fim de semana · cloud agents · @build · @verynormaldev · @poteto</div>
-        <h2>Grok Build ganha Mac, e agentes já levam um ticket do zero ao merge sem humano no loop</h2>
-        <p class="deck">Esta é a edição do fim de semana, reunindo o que você salvou de sexta à noite até domingo. Os dezesseis bookmarks que passaram no corte trazem Cloud Agents rodando em macOS, um fluxo real de 16 PRs autônomos por dia, modelos locais de 35B cabendo em 3,4 GB de RAM, uma aula de crescimento no X e, no Radar, OpenBot, Elad Gil olhando para 2027, uma engine 3D feita para agentes e ajustes finos no Grok Bot.</p>
-        <p class="byline">Posts de @build, @verynormaldev e @poteto · frame do vídeo de lançamento</p>
-        <p>O anúncio do Grok Build na sexta-feira abriu uma frente que faltava no ecossistema de Cloud Agents: agora eles rodam em paralelo também em macOS. Na prática, um agente na nuvem consegue compilar aplicativos iOS direto no Xcode, executar testes no iOS Simulator e gravar o vídeo de demonstração para anexar ao pull request, fechando o ciclo visual que antes exigia uma máquina local.</p>
-        <p>O post do @verynormaldev mostra como essa peça encaixa no dia a dia de quem já tirou o humano do meio do caminho. Ele fechou um fluxo capaz de abrir e fazer merge de 16 PRs num único dia, começando com as skills <code>grill-with-docs</code>, <code>to-spec</code> e <code>to-tickets</code> do Matt Pocock para quebrar a especificação em issues com as decisões já aprovadas antes de qualquer linha de código.</p>
-        <p>A partir daí, cada issue roda num worktree isolado com <code>/tdd</code> e hooks específicos de animação, passa por um <code>/verify</code> inspirado no pstack da @poteto — que sobe o app no simulador do iPhone, navega com Maestro, tira prints de antes e depois e checa o banco local enquanto um code review corre em paralelo — e termina no <code>/babysit-pr</code> do tstack do Theo. O merge só fica travado para o humano quando o diff encosta em CI, hooks ou migração de banco, e cada erro recorrente vira um PR de <code>/correct</code> no fim do ticket.</p>
-        <p>Não por acaso, você também salvou a síntese da própria Lauren (@poteto): estamos entrando numa renascença de linguagens e runtimes e numa era de ouro de testes e verificação. Quando a verificação vira parte automática do harness, o gargalo deixa de ser escrever código e passa a ser definir com clareza o que precisa ser provado antes do deploy.</p>
-        <p class="cta"><a href="https://x.com/build/status/2133990381687918854">Grok Build no Mac</a> · <a href="https://x.com/verynormaldev/status/2134054182923489617">fluxo de 16 PRs</a> · <a href="https://x.com/poteto/status/2119824409087348984">tese da @poteto</a></p>
+        <div class="kicker">capa · openai voyager · gpt-ada · @OpenAI · @SemiAnalysis_ · @LuminaBench · @0xRhinoX · @higgsfield_ai</div>
+        <h2>OpenAI apresenta o GPT-Ada, primeiro modelo do programa Voyager, e ele já reescreve kernels de GPU e monta mundos inteiros</h2>
+        <p class="deck">A edição 100 chega com a maior notícia de IA da semana dominando os seus bookmarks: cinco dos treze posts novos falam do GPT-Ada. A OpenAI abriu o programa Voyager para dar a empresas e pesquisadores acesso antecipado a capacidades de fronteira, e o primeiro modelo dessa leva aparece em benchmarks de hardware, em otimização de inferência e em demos de jogos e animação.</p>
+        <p class="byline">Posts de @OpenAI, @SemiAnalysis_, @LuminaBench, @0xRhinoX e @higgsfield_ai · frames dos vídeos e imagens dos posts</p>
+        <p>No anúncio oficial, a OpenAI explica que batizou o GPT-Ada em homenagem a Ada Lovelace, a matemática do século 19 que imaginou que uma máquina feita para fazer contas poderia um dia compor música. Segundo a empresa, nos testes iniciais o modelo já foi transformador em design de chips, otimização de kernels, engenharia de software, animação e desenvolvimento de jogos, engenharia física, previsão e pesquisa quantitativa, cosmologia e física de partículas, e a ideia do Voyager é trabalhar lado a lado com parceiros e levar o que for aprendido aos modelos disponíveis para todos.</p>
+        <p>O impacto mais concreto apareceu na infraestrutura. A SemiAnalysis diz ter validado no seu benchmark AgentX 1.0 os resultados do GPT-Ada com o Kimi K3.1 Pro: a AMD MI355X chegou a superar em até 2,09 vezes, em tokens por dólar, a melhor implementação pública em NVIDIA GB300 NVL72, mas o modelo também otimizou as GPUs da NVIDIA, entregando 4,64 vezes o throughput por GPU da melhor implementação pública em GB300 a 500 tokens por segundo por usuário. A OpenAI estima que uma conta de US$ 100 milhões em hardware poderia cair para até US$ 28 milhões servindo o mesmo tráfego.</p>
+        <p>A LuminaBench reuniu a tabela de benchmarks de hardware e robótica, em que o GPT-Ada marca 62,6 no Diode PCB Gym contra 33,1 do GPT-6.3 Astra e 78,5% em Real-World Robots contra 51,3%, e contou que um engenheiro usou 70 agentes GPT-Ada para construir do zero uma engine JavaScript de 375 mil linhas em dois dias. Do lado criativo, a @higgsfield_ai fez em one-shot um jogo de ação em mundo aberto na Unreal Engine com o GPT-Ada e disse que, depois de mais de 40 bilhões de tokens de teste, ele é o melhor modelo que já testou para trabalho criativo; já o @0xRhinoX comparou a mesma cena noturna no Blender, em que a Astra entregou blocos cinza e a Ada entregou uma cidade com ruas molhadas, neon, trânsito e pedestres.</p>
+        <p>Para quem acompanha modelos de perto, vale olhar o GPT-Ada menos como mais um chat e mais como um engenheiro de sistemas: o ganho relatado está em otimizar o que roda por baixo, de kernels a placas, e em produzir cenas 3D completas a partir de um prompt. Os números de terceiros ainda são posts de benchmark, então o teste honesto é reproduzir uma tarefa sua e medir custo e qualidade lado a lado com o modelo que você usa hoje.</p>
+        <p class="cta"><a href="https://x.com/OpenAI/status/2135014448427565210">anúncio da @OpenAI</a> · <a href="https://x.com/SemiAnalysis_/status/2135047112945459497">análise da SemiAnalysis</a> · <a href="https://x.com/LuminaBench/status/2135012148988313970">benchmarks da LuminaBench</a> · <a href="https://x.com/0xRhinoX/status/2135078777327858089">comparativo do @0xRhinoX</a> · <a href="https://x.com/higgsfield_ai/status/2135044268607815852">jogo da Higgsfield</a></p>
       </article>
       <div>
         <figure>
-          <img src="2026-12-21/img/grok-build-mac.jpg" alt="Tela do Grok Build rodando um agente em macOS que compila um aplicativo iOS e exibe o resultado no iOS Simulator lado a lado com o resumo do pull request" />
-          <figcaption>Cloud Agents no macOS: build no Xcode, teste no iOS Simulator e gravação de demo anexada direto no PR.</figcaption>
+          <img src="2026-12-22/img/rhino-ada-vs-astra.jpg" alt="Comparativo vertical da mesma cena noturna de corrida no Blender: em cima, GPT-Ada com cidade detalhada, neon e ruas molhadas; embaixo, GPT-6.3 Astra com prédios e carros em blocos cinza" />
+          <figcaption>A mesma cena noturna no Blender: GPT-Ada em cima, GPT-6.3 Astra embaixo, no comparativo do @0xRhinoX.</figcaption>
+        </figure>
+        <figure>
+          <img src="2026-12-22/img/semianalysis-gpt-ada.jpg" alt="Gráfico da SemiAnalysis comparando custo por milhão de tokens entre OpenAI com GPT-Ada, AMD e NVIDIA em diferentes velocidades de geração" />
+          <figcaption>SemiAnalysis: o efeito do GPT-Ada na otimização de inferência em GPUs AMD e NVIDIA.</figcaption>
         </figure>
       </div>
     </section>
 
     <div class="sec">
       <span class="idx">02</span>
-      <h2>Modelos locais em dieta extrema</h2>
-      <span class="kicker">35B em 3,4 GB, Muse Glimmer 30B e o harness Bionic</span>
+      <h2>A resposta da Anthropic</h2>
+      <span class="kicker">Claude Opus 5.6 e Sonnet 5.6, custo por tarefa e uso em dobro</span>
     </div>
 
     <section class="lede-grid">
       <article class="story">
-        <div class="kicker">local llm · ternary · harness · @loyal · @atomic_chat_hq · @lmstudio</div>
-        <h3><a href="https://x.com/loyal/status/2134132554324390155">Loyal Pack of Pups espreme um MoE de 35B para 3,4 GB de RAM mantendo 96% da performance em tarefas de agente</a></h3>
-        <p>A Loyal AI apresentou o Pack of Pups, um modelo ternário Mixture-of-Experts de 35B construído sobre o Qwen 4 35B-A3B e liberado em pesos abertos sob licença Apache 2.0. Segundo o benchmark publicado pela equipe, ele fica 6,9 vezes menor que a base original, preserva 96% do desempenho em tarefas com ferramentas e memória e roda todos os parâmetros ativos em apenas 3,4 GB de RAM — contra mais de 15,6 GB do Meta Muse Glimmer 1.5 30B.</p>
-        <p>O próprio Muse Glimmer 1.5 30B também apareceu nos seus bookmarks do fim de semana, em uma versão sem censura em formato GGUF publicada pela @atomic_chat_hq no Hugging Face. A promessa do pacote é reduzir recusas a quase zero mantendo a qualidade próxima à do modelo original, pronto para rodar localmente em máquinas comuns.</p>
-        <p>E, do lado de quem orquestra esses modelos, o LM Studio destacou o harness de agente Bionic na fronteira de Pareto do Harness Leaderboard da Hugging Face para modelos open-weight. O Bionic empatou em primeiro lugar em performance e ficou em segundo no ranking geral cruzando acurácia e custo por tarefa, reforçando que o harness já pesa tanto quanto o modelo escolhido.</p>
-        <p class="cta"><a href="https://x.com/loyal/status/2134132554324390155">Loyal Pack of Pups</a> · <a href="https://x.com/atomic_chat_hq/status/2134064194043736527">Muse Glimmer 30B GGUF</a> · <a href="https://x.com/lmstudio/status/2133979829326233969">harness Bionic</a></p>
+        <div class="kicker">modelos · anthropic · jogos · @claudeai · @WillDobrev · @higgsfield_ai · @BrOrlandi</div>
+        <h3><a href="https://x.com/claudeai/status/2135097185549070631">Claude Opus 5.6 e Sonnet 5.6 chegam para código, análise e design, e a conversa já gira em torno do custo por tarefa</a></h3>
+        <p>A Anthropic lançou o Claude Opus 5.6 e o Claude Sonnet 5.6, apresentados como dois modelos bem mais inteligentes para código, análise e design, com salvaguardas fortes em áreas de alto risco. Em outro post citado nos seus bookmarks, a própria Anthropic mostrou o Opus 5.6 construindo em código um zoom contínuo de uma floresta de sequoias até os átomos, com uma barra de escala indicando o nível de aproximação, e o descreveu como muito melhor que o Opus 5.5 em simulações e visualizações.</p>
+        <p>O @WillDobrev colocou a pergunta que interessa a quem paga a conta: o Opus 5.6 vai ser melhor que o Astra? Para ele, o ponto principal é o custo por tarefa, e não apenas a posição em rankings. A @higgsfield_ai mostrou o lado prático pedindo ao Opus 5.6, em um único prompt, um jogo de corrida em mundo aberto na Unreal Engine em que o mundo inteiro muda entre as voltas, começando numa estrada litorânea ao pôr do sol e virando uma cidade futurista à noite depois de um túnel, com o Higgsfield MCP para assets, o Blender para modelagem e render numa RTX PRO 6000; o resultado, segundo eles, é o que sete horas de desenvolvimento de jogos rendem em 2026.</p>
+        <p>E o @BrOrlandi resumiu o clima com um "Cancela as férias", ao compartilhar o presente de fim de ano da Anthropic: até o dobro de uso até 3 de janeiro, às 16h PT, aplicado automaticamente para planos elegíveis Pro, Max, Ultra e Team com conta criada antes de 21 de dezembro. Se você usa Claude no dia a dia, é uma boa janela para testar o Opus 5.6 em tarefas longas sem medo de estourar o limite.</p>
+        <p class="cta"><a href="https://x.com/claudeai/status/2135097185549070631">anúncio da @claudeai</a> · <a href="https://x.com/WillDobrev/status/2135115754219422182">pergunta do @WillDobrev</a> · <a href="https://x.com/higgsfield_ai/status/2135155048070230497">jogo de corrida da Higgsfield</a> · <a href="https://x.com/BrOrlandi/status/2135103978384036172">post do @BrOrlandi</a></p>
       </article>
       <div>
         <figure>
-          <img src="2026-12-21/img/loyal-pups.jpg" alt="Tabela comparativa da Loyal AI mostrando o Pack of Pups 35B usando 3,4 GB de RAM contra 16 GB do Muse Glimmer 1.5 30B e mantendo entre 92% e 99% da pontuação do Qwen 4 35B em tarefas de agente" />
-          <figcaption>Pack of Pups 35B vs. Qwen 4 35B e Muse Glimmer 30B: 3,4 GB de RAM para todos os parâmetros ativos.</figcaption>
+          <img src="2026-12-22/img/claude-opus-sonnet-56.jpg" alt="Arte de lançamento dividida entre Claude Opus 5.6, com um camaleão verde sobre fundo escuro, e Claude Sonnet 5.6, com uma estrutura geométrica azul" />
+          <figcaption>A arte de lançamento do Claude Opus 5.6 e do Claude Sonnet 5.6.</figcaption>
         </figure>
         <figure>
-          <img src="2026-12-21/img/lmstudio-bionic.jpg" alt="Gráfico de fronteira de Pareto do Harness Leaderboard da Hugging Face destacando o harness Bionic no topo de acurácia por custo" />
-          <figcaption>O harness Bionic no topo da fronteira de Pareto do leaderboard da Hugging Face.</figcaption>
+          <img src="2026-12-22/img/higgsfield-opus-racing.jpg" alt="Carro esportivo derrapando numa estrada costeira ao pôr do sol, com farol ao fundo, cena do jogo de corrida em mundo aberto feito pelo Claude Opus 5.6 na Unreal Engine" />
+          <figcaption>O jogo de corrida em mundo aberto que a Higgsfield pediu ao Claude Opus 5.6 em um único prompt.</figcaption>
         </figure>
       </div>
     </section>
 
     <div class="sec">
       <span class="idx">03</span>
-      <h2>Distribuição, audiência e tráfego</h2>
-      <span class="kicker">136 mil seguidores em 9 semanas, lição de startup e Meta Ads</span>
-    </div>
-
-    <section class="lede-grid">
-      <article class="story">
-        <div class="kicker">crescimento · distribuição · meta ads · @MaximLevoshin · @greco_dev · @abrahubstudio</div>
-        <h3><a href="https://x.com/MaximLevoshin/status/2134111191274328459">De 100 a 136 mil seguidores em nove semanas no X — e por que engenharia de ponta não salva quem ignora distribuição</a></h3>
-        <p>Maxim Levoshin passou treze anos no X com cerca de 100 seguidores e, em nove semanas publicando de verdade, saltou para 136 mil e recebeu US$ 16.127,90 da plataforma. Em um artigo longo de 43 minutos, ele auditou todos os seus 1.722 posts para separar o que funcionou do que morreu, começando por um experimento revelador: as mesmas quatro linhas de apresentação que renderam 1.868 views em 17 de outubro bateram 176.602 views nove dias depois, sem mudar uma única palavra.</p>
-        <p>O contraponto duro veio no relato de @greco_dev, engenheiro de dados brasileiro que acabou demitido junto com a empresa inteira numa startup americana de IA apoiada por VC. Apesar de dois off-sites internacionais no ano e de uma equipe recheada de mestres e PhDs, o negócio fechou as portas pelo que ele resume em uma frase: distribuição é o novo moat, e nenhum milagre de engenharia segura uma empresa que negligencia marketing e vendas.</p>
-        <p>Fechando o trio comercial do fim de semana, o artigo de @abrahubstudio ataca o lado pago da equação com uma regra simples para Meta Ads: parar de desligar ou escalar campanhas no susto. Depois de investir R$ 334.777,92 no Brasil com mais de R$ 1,1 milhão rastreados no funil, ele defende definir antes do lançamento os critérios numéricos exatos que mantêm ou encerram cada anúncio.</p>
-        <p class="cta"><a href="https://x.com/MaximLevoshin/status/2134111191274328459">artigo de @MaximLevoshin</a> · <a href="https://x.com/greco_dev/status/2134346288338472973">relato de @greco_dev</a> · <a href="https://x.com/abrahubstudio/status/2134652979647074446">guia de Meta Ads</a></p>
-      </article>
-      <div>
-        <figure>
-          <img src="2026-12-21/img/maxim-x-growth.jpg" alt="Ilustração em preto e branco de um grande anfiteatro circular com uma figura solitária segurando uma luz no centro, capa do artigo de Maxim Levoshin sobre crescer no X do zero" />
-          <figcaption>A capa do dossiê de Maxim Levoshin, que dissecou 1.722 posts em nove semanas para explicar o salto no X.</figcaption>
-        </figure>
-        <figure>
-          <img src="2026-12-21/img/abrahub-meta-ads.jpg" alt="Ilustração editorial em fundo creme com uma impressora verde estampada com o ícone da Meta imprimindo notas de dólar e o título Como imprimir dinheiro no Meta Ads" />
-          <figcaption>O ponto central do guia de @abrahubstudio: definir critérios de corte antes da campanha ir ao ar.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <div class="sec">
-      <span class="idx">04</span>
       <h2>Radar</h2>
-      <span class="kicker">OpenBot, Elad Gil 2027, Grok Bot, ChatGPT Marketing e Bob 3D</span>
+      <span class="kicker">Anemll Forge, Google GNM, estúdio 3D com agentes e tráfego vindo de IA</span>
     </div>
 
     <div class="classifieds radar2">
-      <div class="ad span2">
-        <div class="kicker">open source · coworkers · ag-ui · @0penBot · @svpino</div>
-        <figure><img src="2026-12-21/img/openbot.jpg" alt="Cartão de lançamento do OpenBot sobre fundo escuro com o texto Introducing OpenBot e o ícone circular em degradê roxo e azul" /></figure>
-        <h3>OpenBot nasce da equipe do CopilotKit como workspace aberto e customizável para criar coworkers de IA na sua própria infraestrutura</h3>
-        <p>Criado pelo pessoal por trás do CopilotKit e do protocolo AG-UI, o OpenBot chega como alternativa open source a plataformas como Grok Bot, Muse e Dots, com uso pessoal gratuito em desktop, mobile e web. A proposta é conectar agentes já prontos em LangChain, Claude Agent SDK, Google ADK ou Mastra usando qualquer modelo — de OpenAI, Claude, Grok e Gemini a modelos abertos — respondendo com Intelligent UI e rodando na infraestrutura e com a marca da própria equipe. Santiago (@svpino) reforçou o lançamento destacando justamente a combinação de self-hosting com aprendizado contínuo conforme o workspace trabalha.</p>
-        <p class="cta"><a href="https://x.com/0penBot/status/2133578266573447256">anúncio do @0penBot</a> · <a href="https://x.com/svpino/status/2133685584875118852">comentário do @svpino</a></p>
+      <div class="ad">
+        <div class="kicker">local llm · moe · contexto longo · @CerebralCoding_</div>
+        <figure><img src="2026-12-22/img/anemll-forge.jpg" alt="Ilustração de um robô sentado sobre um Mac mini com os números 50 tok/s, 24 GB, 1,4 GiB e 3 engines, divulgando o Anemll Forge" /></figure>
+        <h3>Anemll Forge v0.2.3 roda um MoE de 35B com 136 mil tokens de contexto a 50 tok/s em um Mac mini de 24 GB</h3>
+        <p>O @CerebralCoding_ mostrou o Anemll Forge v0.2.3 rodando o Qwen4-35B-A3B, um MoE com 56,4 bilhões de parâmetros no total, a 136 mil tokens de contexto e 50 tokens por segundo em um Mac mini M6 de 24 GB. O truque está em dividir o trabalho entre três engines: Metal 4 NAX para texto, o ANE para visão em INT8 e a CPU com SME2 para o Engram, com o cache KV8 ocupando só 1,4 GiB em 128 mil tokens. Para quem roda modelos locais, é um sinal de que contexto longo em MoE já cabe em máquinas compactas.</p>
+        <p class="cta"><a href="https://x.com/CerebralCoding_/status/2134991735470055441">post do @CerebralCoding_</a></p>
       </div>
 
       <div class="ad">
-        <div class="kicker">tendências · 2027 · ensaio · @eladgil</div>
-        <figure><img src="2026-12-21/img/eladgil-2027.jpg" alt="Gráfico azul com múltiplas curvas exponenciais pontilhadas em amarelo subindo para a direita, capa do artigo AI 10X acceleration in 2027 de Elad Gil" /></figure>
-        <h3>Elad Gil projeta aceleração de 10× em IA para 2027 e diz que cada ano já equivale a dois ou três ciclos normais</h3>
-        <p>No ensaio mais curtido dos seus bookmarks do fim de semana, Elad Gil mapeia por que o ritmo atual parece outra era mesmo em relação a doze meses atrás. Ele aponta empresas saindo do zero para US$ 1 bilhão em receita em dois anos, a inflexão recente na matemática, os primeiros sinais de robótica útil e uma forma inicial de autoaprimoramento recursivo, enquanto a maior parte do mundo ainda nem sentiu o impacto real.</p>
-        <p class="cta"><a href="https://x.com/eladgil/status/2133665154470683001">ler o ensaio de @eladgil</a></p>
+        <div class="kicker">open source · 3d · humano digital · @berryxia</div>
+        <figure><img src="2026-12-22/img/google-gnm.jpg" alt="Rosto de uma mulher com expressão de surpresa em ambiente externo, frame do vídeo de demonstração do motor 3D de cabeça humana GNM do Google" /></figure>
+        <h3>Google abre o GNM, motor 3D de cabeça humana que reconstrói rosto, olhos, dentes e língua a partir de uma foto</h3>
+        <p>Segundo o @berryxia, o GNM do Google chegou ao topo do GitHub Trending por dois dias seguidos, com mais de 1.240 estrelas em um dia e mais de 4,4 mil no total. O motor reconstrói uma malha 3D de cabeça de alta precisão a partir de uma foto comum ou de um vídeo monocular, com controle independente de pele, expressão e pose, além de olhos, dentes e língua, e o kit GNM Prediction traz rastreamento facial denso de 729 pontos e saída direta de 68 blend shapes de expressão do OpenXR. O código e os assets estão sob Apache 2.0, com uso comercial liberado, e rodam em Linux, macOS e Windows com Python 3.12 ou superior.</p>
+        <p class="cta"><a href="https://x.com/berryxia/status/2134902024001249701">post do @berryxia</a></p>
       </div>
 
       <div class="ad">
-        <div class="kicker">grok bot · tokens · carplay · @vartekxx · @poteto</div>
-        <figure><img src="2026-12-21/img/vartekxx-grokbot.jpg" alt="Banner do guia GrokBot Token Usage mostrando a redução de uso semanal de 100% para 30% em dez passos" /></figure>
-        <h3>Dez ajustes para o limite semanal do Grok Bot durar a semana inteira — e o bot agora também roda no Apple CarPlay</h3>
-        <p>O guia de @vartekxx ataca os maiores vazamentos de cota no Grok Bot: rotinas agendadas acordando sem novidade, bots relendo semanas inteiras de histórico e múltiplos agentes respondendo à mesma pergunta. Entre os prompts prontos está trocar schedules por event triggers com parada imediata quando não há nada relevante. E, fechando o bloco do ecossistema, Lauren (@poteto) destacou que o Grok Bot agora funciona até no Apple CarPlay, somando-se a desktop, celular, Apple Watch e Tesla.</p>
-        <p class="cta"><a href="https://x.com/vartekxx/status/2119105285851656535">guia de @vartekxx</a> · <a href="https://x.com/poteto/status/2133977929516569068">Grok Bot no CarPlay</a></p>
+        <div class="kicker">motion · 3d · agent skills · @choopyplug1</div>
+        <figure><img src="2026-12-22/img/motion-12-repos.jpg" alt="Grade de ícones de aplicativos e ferramentas criativas sob o título Generative 3D Studio, do post com repositórios para motion 3D com agentes" /></figure>
+        <h3>Doze repositórios para transformar um agente de código em um estúdio de motion 3D</h3>
+        <p>O @choopyplug1 listou repositórios que dão a agentes como Claude Code e Codex ferramentas de vídeo e 3D: o HyperFrames da HeyGen, um editor de vídeo open source que escreve HTML e renderiza MP4, o MCP for Blender, skills de Blender 5.3, Three.js e Remotion, o video-shotcraft com 124 receitas de planos para promos de produto, o anatomy para ilustrações isométricas em SVG e o claude-animated-shorts para curtas animados com personagens 2D em mundos 3D. É um bom mapa para quem quer produzir motion e cenas 3D conversando com um agente em vez de aprender cada ferramenta do zero.</p>
+        <p class="cta"><a href="https://x.com/choopyplug1/status/2134775883022078189">lista do @choopyplug1</a></p>
       </div>
 
       <div class="ad">
-        <div class="kicker">marketing · plugin · campanhas · @ChatGPT</div>
-        <figure><img src="2026-12-21/img/chatgpt-marketing.jpg" alt="Interface do plugin ChatGPT for Marketing puxando insights de entrevistas e dados do Slack diretamente na janela de conversa" /></figure>
-        <h3>ChatGPT for Marketing conecta brand guidelines, pesquisas de clientes e campanhas antigas direto na conversa</h3>
-        <p>A OpenAI lançou o plugin ChatGPT for Marketing para plugar ferramentas de marketing diretamente ao chat e puxar contexto real da marca antes de criar qualquer peça. Com isso, dá para redigir briefings criativos, explorar conceitos de anúncio, rascunhar e-mails e analisar desempenho de campanhas sem começar do zero a cada prompt.</p>
-        <p class="cta"><a href="https://x.com/ChatGPT/status/2134039032632135764">post do @ChatGPT</a></p>
-      </div>
-
-      <div class="ad">
-        <div class="kicker">3d · agentes · rattle · @bndrw88</div>
-        <figure><img src="2026-12-21/img/bob-3d-frame.jpg" alt="Comparativo de velocidade entre Blender 4.0.2 em 56,3 ms ainda sem render e a engine Bob finalizando uma conexão metálica em T com path tracing em 11,6 ms" /></figure>
-        <h3>Bob é uma engine 3D de 1,35 MB escrita em Rattle para agentes fazerem modelagem por script mais rápido que o Blender</h3>
-        <p>Apresentada por @bndrw88 com a provocação de "matar o Blender", a Bob é uma engine 3D minúscula pensada desde a origem para agentes de código gerarem peças por script. No comparativo em vídeo, enquanto o Blender ainda inicia o script em 56,3 ms, a Bob conclui os quatro passos geométricos de uma conexão em T com render em 11,6 ms.</p>
-        <p class="cta"><a href="https://x.com/bndrw88/status/2134160684900602063">thread do @bndrw88</a></p>
+        <div class="kicker">geo · aeo · tráfego orgânico · @Gustavo_Hermont</div>
+        <figure class="type-fig"><div><b>17.257</b><span>acessos vindos de IA em duas semanas num site de comparação de ar-condicionado</span></div></figure>
+        <h3>Site de comparação de ar-condicionado ganha 17.257 acessos de IA em duas semanas sendo citado pelo SearchBot da OpenAI</h3>
+        <p>O @Gustavo_Hermont contou que criou um site comparando marcas de ar-condicionado e que, em duas semanas, ele somou 17.257 acessos vindos de IA, com o OpenAI SearchBot lendo e citando as páginas. O processo que ele descreve passa por estruturar o conteúdo para SEO, GEO e AEO, inspecionar nas ferramentas de desenvolvedor do navegador quais consultas e fontes o ChatGPT usou para montar respostas no nicho, facilitar a leitura pelos robôs e acompanhar os resultados de perto. A lição vale para qualquer negócio de nicho: ser a referência clara em um tema específico ajuda a ser encontrado e indicado pelas IAs.</p>
+        <p class="cta"><a href="https://x.com/Gustavo_Hermont/status/2134786386305912985">post do @Gustavo_Hermont</a></p>
       </div>
     </div>
 
     <div class="sec">
-      <span class="idx">05</span>
+      <span class="idx">04</span>
       <h2>Hora do Hands-on</h2>
       <span class="kicker">três testes de dez minutos</span>
     </div>
 
     <div class="classifieds handson">
       <div class="ad">
-        <div class="kicker">teste 1 · segunda chance no x</div>
-        <h3>Escolha um post técnico seu que flopou nos últimos 30 dias e publique de novo com abertura mais limpa</h3>
-        <p>Inspirado no achado de Maxim Levoshin — que viu o mesmo texto de quatro linhas saltar de 1,8 mil para 176 mil views nove dias depois —, abra seu perfil no X e pesque uma ideia boa que morreu abaixo de mil impressões. Publique novamente hoje sem mudar o argumento central, ajustando apenas o ritmo da primeira linha, e compare o alcance depois de 24 horas para separar qualidade de timing.</p>
+        <div class="kicker">teste 1 · duelo de cena 3d</div>
+        <h3>Dê o mesmo prompt de cena 3D a dois modelos e compare o resultado lado a lado</h3>
+        <p>Inspirado no comparativo do @0xRhinoX, escreva um prompt curto pedindo uma cena noturna de cidade em Three.js ou Blender, com ruas molhadas, neon e tráfego, e rode exatamente o mesmo texto no modelo que você usa hoje e em outro disponível. Compare detalhes, iluminação e coerência da cena, e anote quanto tempo e quantas tentativas cada um levou para chegar a algo apresentável.</p>
       </div>
       <div class="ad">
-        <div class="kicker">teste 2 · evidência obrigatória no pr</div>
-        <h3>Crie um gate simples que exige print ou log de teste antes de aprovar qualquer PR feito por agente</h3>
-        <p>Pegue um repositório ativo onde você já usa agente de código e adicione ao template de pull request um checklist curto de evidência visual ou saída de teste, além de uma regra clara de quais arquivos — como CI ou migrações de banco — nunca entram em auto-merge. É o primeiro tijolo do fluxo de verificação do @verynormaldev e da @poteto, e já corta boa parte da revisão manual.</p>
+        <div class="kicker">teste 2 · custo por tarefa</div>
+        <h3>Meça o custo por tarefa de um agente em vez de olhar só o benchmark do modelo</h3>
+        <p>Seguindo a provocação do @WillDobrev, escolha uma tarefa real e repetível do seu fluxo, como corrigir um bug pequeno ou escrever testes para uma função, e execute com dois modelos registrando tokens de entrada e saída, tempo e se o resultado passou na sua revisão. Divida o custo total pelo número de tarefas concluídas com sucesso para descobrir qual modelo sai mais barato de verdade.</p>
       </div>
       <div class="ad">
-        <div class="kicker">teste 3 · faxina de cota</div>
-        <h3>Audite suas rotinas agendadas e troque pelo menos um polling periódico por gatilho de evento</h3>
-        <p>Seguindo o diagnóstico de @vartekxx sobre vazamento de tokens, abra a lista de rotinas ativas dos seus bots e identifique aquela que acorda toda hora apenas para responder que não há novidade. Troque a checagem por um event trigger ou adicione uma regra explícita de saída imediata quando nada mudou, e acompanhe a queda no consumo semanal.</p>
+        <div class="kicker">teste 3 · o que a ia cita</div>
+        <h3>Descubra quais fontes a IA consulta antes de responder sobre o seu nicho</h3>
+        <p>Como sugere o @Gustavo_Hermont, abra o ChatGPT com as ferramentas de desenvolvedor do navegador, faça uma pergunta típica de cliente sobre o seu nicho e inspecione as consultas e fontes usadas na resposta. Veja se o seu site ou conteúdo aparece, anote quais páginas foram citadas e escolha uma melhoria simples, como uma página de comparação clara ou uma versão em texto fácil de ler, para publicar ainda esta semana.</p>
       </div>
     </div>
 
     <footer>
-      <span>ed. 99 · 21 dez 2026 · 16 bookmarks · fim de semana</span>
+      <span>ed. 100 · 22 dez 2026 · 13 bookmarks · edição especial</span>
       <a class="badge-x" href="https://x.com/clovistx" target="_blank" rel="noopener"><i aria-hidden="true"></i>bookmarks de <b>@clovistx</b></a>
       <label class="ed-nav">
         <span>ed.</span>
         <select data-editions aria-label="Edição">
-            <option value="2026-12-21" selected>99 · 21 dez 2026</option>
+            <option value="2026-12-22" selected>100 · 22 dez 2026</option>
+            <option value="2026-12-21">99 · 21 dez 2026</option>
             <option value="2026-12-18">98 · 18 dez 2026</option>
             <option value="2026-12-17">97 · 17 dez 2026</option>
             <option value="2026-12-16">96 · 16 dez 2026</option>
@@ -433,11 +433,11 @@
     var cur = root.querySelector("[data-listen-cur]");
     var dur = root.querySelector("[data-listen-dur]");
     var state = root.querySelector("[data-listen-state]");
-    var peaks = [100,74,61,75,73,69,75,80,72,70,66,55,66,73,68,70,59,80,69,69,70,63,67,72,65,68,73,73,66,63,68,63,62,62,66,58,67,73,62,63,44,67,65,63,69,64,53,83,61,63,65,70,58,63,71,65,61,68,73,68,57,48,66,64,67,58,65,60,70,73,69,57];
+    var peaks = [100,75,55,66,69,67,61,80,71,70,58,72,65,71,71,58,57,75,69,66,55,70,67,58,60,52,64,59,70,72,58,67,57,69,55,62,66,60,49,72,80,76,58,71,51,69,68,63,64,51,53,54,58,71,58,52,59,72,54,42,66,48,58,63,58,53,66,57,62,54,58,56];
     wave.querySelectorAll(".bars").forEach(function (el) {
       el.innerHTML = peaks.map(function (h) { return '<i style="height:' + h + '%"></i>'; }).join("");
     });
-    var total = 170.27;
+    var total = 133.46;
     function fmt(t) { t = Math.max(0, Math.floor(t)); return Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0"); }
     function fmtTotal(t) { t = Math.round(t); return Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0"); }
     function paint(t) {
