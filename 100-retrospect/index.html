@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>STASH 100 · Retrospectiva das cem edições</title>
+  <meta name="description" content="Cem edições de STASH: os 14 marcos de IA, ferramentas e mundo, de setembro a dezembro de 2026, em vídeo e linha do tempo." />
+  <meta name="theme-color" content="#0c0d10" />
+  <meta property="og:title" content="STASH 100 · Retrospectiva das cem edições" />
+  <meta property="og:description" content="Os 14 marcos que definiram quatro meses de IA, ferramentas e mundo, em vídeo e linha do tempo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://clovistx.github.io/stash/100-retrospect/video/poster.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="../favicon.ico" sizes="48x48" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180" />
+  <link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="../icon-512.png" />
+  <style>
+:root{--bg:#0c0d10;--panel:#14151a;--line:#2a2c33;--ink:#ecece8;--mute:#8b8d96;--gold:#FFD400}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:"IBM Plex Sans",system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+.shell{max-width:1200px;margin:0 auto;padding:22px 24px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);border:1px solid var(--line);padding:10px 14px}
+.topbar a.back{color:var(--ink)}.topbar a.back b{color:var(--gold);font-weight:500}
+.topbar .spec{color:var(--gold)}
+.cover{position:relative;margin-top:22px;background:var(--gold);color:#0c0d10;padding:34px 40px 30px;overflow:hidden;border-top:8px solid #0c0d10;box-shadow:0 0 0 1px var(--gold)}
+.cover::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 79px,#0c0d1012 79px 80px);pointer-events:none}
+.cover-top{position:relative;z-index:1;display:flex;justify-content:space-between;gap:12px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;border-bottom:2px solid #0c0d10;padding-bottom:12px}
+.cover-main{position:relative;z-index:1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:end;padding-top:22px}
+.big100{font-family:Syne,sans-serif;font-weight:800;font-size:262px;line-height:.74;letter-spacing:-.09em;margin-left:-8px;padding-bottom:10px}
+.cover h1{font-family:Syne,sans-serif;font-weight:800;font-size:44px;line-height:.98;letter-spacing:-.055em;text-transform:uppercase}
+.cover .sub{display:inline-block;margin-top:18px;background:#0c0d10;color:var(--gold);font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px}
+.cover .deck{margin-top:16px;font-size:17px;line-height:1.45;max-width:36em;color:#1b1c20}
+.cover-bot{position:relative;z-index:1;display:flex;gap:14px;margin-top:26px;padding-top:12px;border-top:2px solid #0c0d10;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;justify-content:space-between}
+.sec{display:flex;align-items:baseline;gap:16px;padding:40px 0 14px}
+.sec .idx{font-family:"IBM Plex Mono",monospace;color:var(--gold);font-size:12px;letter-spacing:.16em}
+.sec h2{font-family:Syne,sans-serif;font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:-.03em}
+.sec .k{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.vframe{position:relative;aspect-ratio:16/9;background:#050506;border:1px solid var(--line);overflow:hidden}
+.vframe video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;background:#050506}
+.vnote{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:14px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.06em;color:var(--mute)}
+.vnote b{color:var(--gold);font-weight:500;text-transform:uppercase;letter-spacing:.14em}
+.tl{position:relative;margin-top:6px;padding:8px 0 10px}
+.tl::before{content:"";position:absolute;left:226px;top:0;bottom:0;width:3px;margin-left:-1px;background:linear-gradient(180deg,var(--gold),var(--gold) 92%,#ffd40000)}
+.month{position:relative;display:flex;align-items:center;margin:22px 0 18px;height:34px}
+.month span{margin-left:226px;transform:translateX(-50%);position:relative;z-index:1;background:var(--gold);color:#0c0d10;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;padding:8px 16px;white-space:nowrap}
+.month span b{font-weight:500;opacity:.6}
+.month::after{content:"";position:absolute;left:calc(226px + 70px);right:0;top:50%;height:1px;background:var(--line)}
+.item{position:relative;display:grid;grid-template-columns:200px 54px minmax(0,1fr);align-items:start;margin-bottom:22px}
+.when{text-align:right;padding-top:22px}
+.when .d{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.when .e{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:3px}
+.node{position:relative;height:100%;display:flex;justify-content:center;padding-top:24px}
+.node i{display:block;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--gold);margin-left:-1px;position:relative;z-index:1;box-shadow:0 0 0 5px var(--bg)}
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);padding:20px 26px 22px;overflow:hidden}
+.card .num{position:absolute;right:20px;top:2px;font-family:Syne,sans-serif;font-weight:800;font-size:92px;letter-spacing:-.07em;line-height:1;color:transparent;-webkit-text-stroke:1.5px #FFD40055;pointer-events:none}
+.cat{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;position:relative;padding-right:70px}
+.cat em{font-style:normal;color:#0c0d10;background:var(--gold);padding:2px 7px;margin-left:4px}
+.card h3{font-family:Syne,sans-serif;font-weight:800;font-size:26px;line-height:1.05;letter-spacing:-.045em;max-width:17em;position:relative}
+.card p{margin-top:9px;font-size:15.5px;line-height:1.5;color:#b9b9b3;max-width:41em;position:relative}
+.ed-links{position:relative;display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.ed-links a{color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .15s,border-color .15s}
+.ed-links a:hover,.ed-links a:focus-visible{color:var(--gold);border-color:var(--gold)}
+.item.final .card{background:var(--gold);color:#0c0d10;border-color:var(--gold);padding:26px 30px 28px}
+.item.final .card .num{-webkit-text-stroke:2px #0c0d1055;font-size:150px;top:-4px}
+.item.final .cat{color:#0c0d10}.item.final .cat em{background:#0c0d10;color:var(--gold)}
+.item.final h3{font-size:64px;letter-spacing:-.06em;max-width:none}
+.item.final p{color:#1b1c20;font-size:16px}
+.item.final .node i{background:var(--gold);width:22px;height:22px;margin-left:-4px;margin-top:-3px;box-shadow:0 0 0 5px var(--bg),0 0 0 8px var(--gold)}
+.item.final .when .d{color:var(--gold)}
+.endcap{margin:4px 0 0 226px;transform:translateX(-50%);width:max-content;font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);padding-top:2px}
+footer{margin-top:44px;border-top:8px solid var(--gold);background:var(--panel);padding:26px 28px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:30px;align-items:center}
+footer .f100{font-family:Syne,sans-serif;font-weight:800;font-size:64px;letter-spacing:-.07em;line-height:.8;color:var(--gold)}
+footer p{font-size:15px;color:#c9c9c4;line-height:1.45}footer p small{display:block;margin-top:6px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+footer .btns{display:flex;gap:12px}
+footer a{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;padding:13px 18px;white-space:nowrap;text-align:center}
+footer .p{background:var(--gold);color:#0c0d10;border:1px solid var(--gold)}footer .s{border:1px solid var(--line);color:var(--ink)}
+@media (max-width:900px){
+ .cover{padding:26px 22px 22px}
+ .cover-main{grid-template-columns:1fr;gap:18px}
+ .big100{font-size:min(262px,40vw);margin-left:-4px;padding-bottom:0}
+ .cover h1{font-size:34px}
+ .cover-bot{flex-wrap:wrap;gap:6px 14px}
+ footer{grid-template-columns:1fr;gap:18px}
+ footer .btns{flex-direction:column}
+}
+@media (max-width:760px){
+ .shell{padding:14px 14px 32px}
+ .topbar{padding:9px 12px;font-size:10px;letter-spacing:.1em}
+ .cover-top{font-size:10px;letter-spacing:.1em}
+ .cover-top span:nth-child(3){display:none}
+ .cover .deck{font-size:15.5px}
+ .cover .sub{font-size:10.5px;letter-spacing:.08em}
+ .cover-bot{font-size:10px;letter-spacing:.1em}
+ .cover-bot span:nth-child(3){display:none}
+ .sec{padding:30px 0 12px;gap:10px;flex-wrap:wrap}
+ .sec h2{font-size:19px}
+ .tl::before{left:14px}
+ .month{margin:18px 0 14px}
+ .month span{margin-left:0;transform:none;font-size:11px;padding:7px 12px}
+ .month::after{left:150px}
+ .item{grid-template-columns:30px minmax(0,1fr);grid-template-areas:"node when" "node card";margin-bottom:20px}
+ .node{grid-area:node;padding-top:3px;justify-content:flex-start;padding-left:6px}
+ .node i{margin-left:0}
+ .when{grid-area:when;text-align:left;padding:0 0 8px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+ .when .e{margin-top:0}
+ .when .d{font-size:12px}
+ .card{grid-area:card;padding:18px 18px 18px}
+ .card .num{font-size:64px;right:12px}
+ .card h3{font-size:23px;max-width:none}
+ .card p{font-size:15px}
+ .cat{padding-right:52px}
+ .item.final .card{padding:22px 20px 24px}
+ .item.final .card .num{font-size:96px}
+ .item.final h3{font-size:clamp(38px,12vw,56px)}
+ .item.final .node i{margin-left:-3px;width:20px;height:20px}
+ .endcap{margin-left:14px}
+ footer{padding:22px 18px}
+}
+@media (max-width:900px){.cover-main{grid-template-columns:minmax(0,1fr)}.big100{font-size:min(262px,33vw)}}
+@media (max-width:760px){
+ .card h3{padding-right:44px}
+ .card .num{font-size:54px;right:10px;top:6px}
+ .item.final .card{overflow:hidden}
+ .item.final h3{font-size:11.5vw;white-space:nowrap;padding-right:0}
+ .item.final .card .num{font-size:84px;top:auto;bottom:-4px;right:8px}
+ .item.final .cat{padding-right:0}
+ .endcap{margin-left:0;transform:none;padding-left:30px}
+}
+@media (max-width:760px){.item.final .when{padding-left:14px}.item.final .node{padding-top:0}}
+@media (max-width:760px){.item.final h3{font-size:8.8vw}.item.final .card .num{font-size:60px;bottom:6px}.item.final p{padding-right:64px}}
+</style>
+</head>
+<body>
+<div class="shell">
+ <div class="topbar"><a class="back" href="../"><b>←</b> STASH</a><span class="spec">edição especial · 100</span></div>
+
+ <section class="cover">
+  <div class="cover-top"><span>STASH · Edição especial</span><span>Retrospectiva</span><span>Clovis Teixeira · bookmarks do X</span></div>
+  <div class="cover-main">
+   <div class="big100">100</div>
+   <div>
+    <h1>Cem edições<br>de STASH</h1>
+    <span class="sub">100 edições · Setembro a Dezembro de 2026</span>
+    <p class="deck">Dos bookmarks de um X noturno à história da tecnologia em quatro meses: os catorze marcos que definiram o ano na IA, nas ferramentas e no mundo.</p>
+   </div>
+  </div>
+  <div class="cover-bot"><span>Vídeo · 1:32</span><span>Linha do tempo · 14 marcos</span><span>Edições 01 a 100</span></div>
+ </section>
+
+ <div class="sec"><span class="idx">▶ 01</span><h2>Vídeo</h2><span class="k">1:32 · voz helix</span></div>
+ <div class="vframe"><video controls playsinline preload="metadata" poster="video/poster.jpg"><source src="video/stash-100-retrospectiva.mp4" type="video/mp4" />Seu navegador não reproduz vídeo HTML5.</video></div>
+ <p class="vnote"><b>Assista à retrospectiva em vídeo</b><span>·</span><span>1:32</span><span>·</span><span>voz helix</span></p>
+
+ <div class="sec"><span class="idx">↓ 02</span><h2>Linha do tempo</h2><span class="k">14 marcos · do mais antigo ao mais recente</span></div>
+ <div class="tl">
+<div class="month"><span>SETEMBRO <b>· 2 marcos</b></span></div>
+<article class="item"><div class="when"><div class="d">18 set 2026</div><div class="e">edição 20</div></div><div class="node"><i></i></div><div class="card"><span class="num">01</span><div class="cat">Modelos · System One</div><h3>Jev sai do hype e ganha API</h3><p>Decisões diretas em milissegundos, sem gerar texto longo.</p><div class="ed-links"><a href="../2026-09-18/">Ed. 20 →</a></div></div></article>
+<article class="item"><div class="when"><div class="d">23 set 2026</div><div class="e">edição 25</div></div><div class="node"><i></i></div><div class="card"><span class="num">02</span><div class="cat">Modelos · Anthropic</div><h3>Claude Opus 5.5 abre a família</h3><p>Estreia já no Cursor e sobe a régua em engenharia e bug hunt.</p><div class="ed-links"><a href="../2026-09-23/">Ed. 25 →</a></div></div></article>
+<div class="month"><span>OUTUBRO <b>· 2 marcos</b></span></div>
+<article class="item"><div class="when"><div class="d">09 out 2026</div><div class="e">edição 36</div></div><div class="node"><i></i></div><div class="card"><span class="num">03</span><div class="cat">3D · GPT-6 Astra</div><h3>GPT-6 Astra gera 3D no navegador</h3><p>Cena completa em Three.js com iluminação e física em tempo real.</p><div class="ed-links"><a href="../2026-10-09/">Ed. 36 →</a></div></div></article>
+<article class="item"><div class="when"><div class="d">16 out 2026</div><div class="e">edição 43</div></div><div class="node"><i></i></div><div class="card"><span class="num">04</span><div class="cat">Mundo · Tesla</div><h3>O Roadster decolou</h3><p>Loop de cabeça pra baixo no half pipe e zero a 60 mph em 0,81 s.</p><div class="ed-links"><a href="../2026-10-16/">Ed. 43 →</a></div></div></article>
+<div class="month"><span>NOVEMBRO <b>· 2 marcos</b></span></div>
+<article class="item"><div class="when"><div class="d">13–24 nov 2026</div><div class="e">eds. 69 · 80</div></div><div class="node"><i></i></div><div class="card"><span class="num">05</span><div class="cat">Poder · Nvidia</div><h3>Jensen Huang sai e volta à Nvidia</h3><p>Crise digna de espionagem afasta o fundador. Onze dias depois, o conselho devolve o cargo.</p><div class="ed-links"><a href="../2026-11-13/">Ed. 69 →</a><a href="../2026-11-24/">Ed. 80 →</a></div></div></article>
+<article class="item"><div class="when"><div class="d">26 nov 2026</div><div class="e">edição 82</div></div><div class="node"><i></i></div><div class="card"><span class="num">06</span><div class="cat">Local AI · Thinking Machines</div><h3>Inkling 2 Mini incendeia a IA local</h3><p>1 bit no iPhone, 254 tok/s no MLX-Serve e nvfp4 no llama.cpp.</p><div class="ed-links"><a href="../2026-11-26/">Ed. 82 →</a></div></div></article>
+<div class="month"><span>DEZEMBRO <b>· 8 marcos</b></span></div>
+<article class="item"><div class="when"><div class="d">01 dez 2026</div><div class="e">edição 85</div></div><div class="node"><i></i></div><div class="card"><span class="num">07</span><div class="cat">Ferramentas · Grok Build</div><h3>O Cursor virou Grok Build</h3><p>Janela de agentes reescrita do zero por agentes em seis semanas.</p><div class="ed-links"><a href="../2026-12-01/">Ed. 85 →</a></div></div></article>
+<article class="item"><div class="when"><div class="d">02 dez 2026</div><div class="e">edição 86</div></div><div class="node"><i></i></div><div class="card"><span class="num">08</span><div class="cat">Modelos abertos · Amazon</div><h3>Amazon abre os pesos do Ergo</h3><p>Modelo aberto de 1,1 trilhão de parâmetros publicado no Hugging Face.</p><div class="ed-links"><a href="../2026-12-02/">Ed. 86 →</a></div></div></article>
+<article class="item"><div class="when"><div class="d">04 dez 2026</div><div class="e">edição 88</div></div><div class="node"><i></i></div><div class="card"><span class="num">09</span><div class="cat">Segurança · NSA</div><h3>NSA acelera o pós-quântico</h3><p>Alerta oficial pressiona migração imediata e põe o SSH na pauta.</p><div class="ed-links"><a href="../2026-12-04/">Ed. 88 →</a></div></div></article>
+<article class="item"><div class="when"><div class="d">04 dez 2026</div><div class="e">edição 88</div></div><div class="node"><i></i></div><div class="card"><span class="num">10</span><div class="cat">Google · Gemini 4 Neon</div><h3>Gemini 4 Neon: a volta do Google</h3><p>Mantém foco a noite toda e acha 86% de ganho onde outros desistiram.</p><div class="ed-links"><a href="../2026-12-04/">Ed. 88 →</a></div></div></article>
+<article class="item"><div class="when"><div class="d">15 dez 2026</div><div class="e">edição 95</div></div><div class="node"><i></i></div><div class="card"><span class="num">11</span><div class="cat">Computer use · OpenAI</div><h3>OpenAI lança o Skydive no Mac</h3><p>Você fala ou digita no ChatGPT e o agente opera o computador por você.</p><div class="ed-links"><a href="../2026-12-15/">Ed. 95 →</a></div></div></article>
+<article class="item"><div class="when"><div class="d">16 dez 2026</div><div class="e">edição 96</div></div><div class="node"><i></i></div><div class="card"><span class="num">12</span><div class="cat">Engenharia · Shopify</div><h3>Shopify: de 15K para 70K PRs por semana</h3><p>Volume quase quintuplica enquanto incidentes caem para 0,05–0,08 a cada 10 mil PRs.</p><div class="ed-links"><a href="../2026-12-16/">Ed. 96 →</a></div></div></article>
+<article class="item"><div class="when"><div class="d">21 dez 2026</div><div class="e">edição 100</div></div><div class="node"><i></i></div><div class="card"><span class="num">13</span><div class="cat">Modelos · Anthropic</div><h3>Claude Opus 5.6 trabalha por horas</h3><p>Lançado hoje para código complexo, diagramas e 3D com pouca supervisão, pelo mesmo preço do 5.5.</p></div></article>
+<article class="item final"><div class="when"><div class="d">Dez 2026</div><div class="e">edição 100</div></div><div class="node"><i></i></div><div class="card"><span class="num">14</span><div class="cat">Fim da linha · <em>último marco</em></div><h3>GPT-ADA</h3><p>O último marco da retrospectiva fecha as cem edições do STASH e sela quatro meses de aceleração na IA, nas ferramentas e no mundo.</p></div></article>
+<div class="endcap">fim da linha</div>
+</div>
+
+ <footer>
+  <div class="f100">100</div>
+  <p>Obrigado por ler as cem primeiras edições. O STASH continua todo dia, direto dos bookmarks do Clovis.<small>STASH · edição especial · 2026</small></p>
+  <div class="btns"><a class="s" href="../">← Voltar ao STASH</a><a class="p" href="../assinar/">Assinar a newsletter</a></div>
+ </footer>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "600ff9f9f66a4d1caf36727797127821"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
