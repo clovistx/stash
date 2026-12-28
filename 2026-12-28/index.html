@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>STASH / 104 · 28 dez 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=25" />
+  <link rel="icon" href="/stash/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/stash/favicon.ico" sizes="48x48" />
+  <link rel="apple-touch-icon" href="/stash/apple-touch-icon.png" sizes="180x180" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/stash/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/stash/icon-512.png" />
+</head>
+<body>
+  <div class="shell">
+    <div class="hud">
+      <span>GRU / <b>seg</b></span>
+      <span>signal · stash</span>
+      <label class="ed-nav">
+        <span>ed.</span>
+        <select data-editions aria-label="Edição">
+            <option value="2026-12-28" selected>104 · 28 dez 2026</option>
+            <option value="2026-12-25">103 · 25 dez 2026</option>
+            <option value="2026-12-24">102 · 24 dez 2026</option>
+            <option value="2026-12-23">101 · 23 dez 2026</option>
+            <option value="2026-12-22">100 · 22 dez 2026</option>
+            <option value="2026-12-21">99 · 21 dez 2026</option>
+            <option value="2026-12-18">98 · 18 dez 2026</option>
+            <option value="2026-12-17">97 · 17 dez 2026</option>
+            <option value="2026-12-16">96 · 16 dez 2026</option>
+            <option value="2026-12-15">95 · 15 dez 2026</option>
+            <option value="2026-12-14">94 · 14 dez 2026</option>
+            <option value="2026-12-11">93 · 11 dez 2026</option>
+            <option value="2026-12-10">92 · 10 dez 2026</option>
+            <option value="2026-12-09">91 · 09 dez 2026</option>
+            <option value="2026-12-08">90 · 08 dez 2026</option>
+            <option value="2026-12-07">89 · 07 dez 2026</option>
+            <option value="2026-12-04">88 · 04 dez 2026</option>
+            <option value="2026-12-03">87 · 03 dez 2026</option>
+            <option value="2026-12-02">86 · 02 dez 2026</option>
+            <option value="2026-12-01">85 · 01 dez 2026</option>
+            <option value="2026-11-30">84 · 30 nov 2026</option>
+            <option value="2026-11-27">83 · 27 nov 2026</option>
+            <option value="2026-11-26">82 · 26 nov 2026</option>
+            <option value="2026-11-25">81 · 25 nov 2026</option>
+            <option value="2026-11-24">80 · 24 nov 2026</option>
+            <option value="2026-11-23">79 · 23 nov 2026</option>
+            <option value="2026-11-22">78 · 22 nov 2026</option>
+            <option value="2026-11-21">77 · 21 nov 2026</option>
+            <option value="2026-11-20">76 · 20 nov 2026</option>
+            <option value="2026-11-19">75 · 19 nov 2026</option>
+            <option value="2026-11-18">74 · 18 nov 2026</option>
+            <option value="2026-11-17">73 · 17 nov 2026</option>
+            <option value="2026-11-16">72 · 16 nov 2026</option>
+            <option value="2026-11-15">71 · 15 nov 2026</option>
+            <option value="2026-11-14">70 · 14 nov 2026</option>
+            <option value="2026-11-13">69 · 13 nov 2026</option>
+            <option value="2026-11-12">68 · 12 nov 2026</option>
+            <option value="2026-11-11">67 · 11 nov 2026</option>
+            <option value="2026-11-10">66 · 10 nov 2026</option>
+            <option value="2026-11-09">65 · 09 nov 2026</option>
+            <option value="2026-11-08">64 · 08 nov 2026</option>
+            <option value="2026-11-07">63 · 07 nov 2026</option>
+            <option value="2026-11-06">62 · 06 nov 2026</option>
+            <option value="2026-11-05">61 · 05 nov 2026</option>
+            <option value="2026-11-04">60 · 04 nov 2026</option>
+            <option value="2026-11-03">59 · 03 nov 2026</option>
+            <option value="2026-11-02">58 · 02 nov 2026</option>
+            <option value="2026-11-01">57 · 01 nov 2026</option>
+            <option value="2026-10-31">56 · 31 out 2026</option>
+            <option value="2026-10-30">55 · 30 out 2026</option>
+            <option value="2026-10-29">54 · 29 out 2026</option>
+            <option value="2026-10-28">53 · 28 out 2026</option>
+            <option value="2026-10-27">52 · 27 out 2026</option>
+            <option value="2026-10-25">51 · 25 out 2026</option>
+            <option value="2026-10-24">50 · 24 out 2026</option>
+            <option value="2026-10-23">49 · 23 out 2026</option>
+            <option value="2026-10-22">48 · 22 out 2026</option>
+            <option value="2026-10-21">47 · 21 out 2026</option>
+            <option value="2026-10-20">46 · 20 out 2026</option>
+            <option value="2026-10-19">45 · 19 out 2026</option>
+            <option value="2026-10-17">44 · 17 out 2026</option>
+            <option value="2026-10-16">43 · 16 out 2026</option>
+            <option value="2026-10-15">42 · 15 out 2026</option>
+            <option value="2026-10-14">41 · 14 out 2026</option>
+            <option value="2026-10-13">40 · 13 out 2026</option>
+            <option value="2026-10-12">39 · 12 out 2026</option>
+            <option value="2026-10-11">38 · 11 out 2026</option>
+            <option value="2026-10-10">37 · 10 out 2026</option>
+            <option value="2026-10-09">36 · 09 out 2026</option>
+            <option value="2026-10-08">35 · 08 out 2026</option>
+            <option value="2026-10-06">34 · 06 out 2026</option>
+            <option value="2026-10-04">33 · 04 out 2026</option>
+            <option value="2026-10-02">32 · 02 out 2026</option>
+            <option value="2026-10-01">31 · 01 out 2026</option>
+            <option value="2026-09-30">30 · 30 set 2026</option>
+            <option value="2026-09-29">29 · 29 set 2026</option>
+            <option value="2026-09-28">28 · 28 set 2026</option>
+            <option value="2026-09-25">27 · 25 set 2026</option>
+            <option value="2026-09-24">26 · 24 set 2026</option>
+            <option value="2026-09-23">25 · 23 set 2026</option>
+            <option value="2026-09-22">24 · 22 set 2026</option>
+            <option value="2026-09-21">23 · 21 set 2026</option>
+            <option value="2026-09-20">22 · 20 set 2026</option>
+            <option value="2026-09-19">21 · 19 set 2026</option>
+            <option value="2026-09-18">20 · 18 set 2026</option>
+            <option value="2026-09-17">19 · 17 set 2026</option>
+            <option value="2026-09-16">18 · 16 set 2026</option>
+            <option value="2026-09-15">17 · 15 set 2026</option>
+            <option value="2026-09-12">16 · 12 set 2026</option>
+            <option value="2026-09-11">15 · 11 set 2026</option>
+            <option value="2026-09-10">14 · 10 set 2026</option>
+            <option value="2026-09-09">13 · 09 set 2026</option>
+            <option value="2026-09-08">12 · 08 set 2026</option>
+            <option value="2026-09-07">11 · 07 set 2026</option>
+            <option value="2026-09-06">10 · 06 set 2026</option>
+            <option value="2026-09-05">09 · 05 set 2026</option>
+            <option value="2026-09-04">08 · 04 set 2026</option>
+            <option value="2026-09-03">07 · 03 set 2026</option>
+            <option value="2026-09-02">06 · 02 set 2026</option>
+            <option value="2026-09-01">05 · 01 set 2026</option>
+            <option value="2026-08-31">04 · 31 ago 2026</option>
+            <option value="2026-08-29">03 · 29 ago 2026</option>
+            <option value="2026-08-28">02 · 28 ago 2026</option>
+            <option value="2026-08-27">01 · 27 ago 2026</option>
+        </select>
+      </label>
+      <a class="arquivo" href="../arquivo.html">arquivo</a>
+      <a class="arquivo" href="../assinar/">assinar</a>
+      <span>2026.12.28 · 104</span>
+    </div>
+
+    <header class="mast">
+      <div class="issue">104</div>
+      <div class="wordmark">Stash</div>
+      <div class="meta">Clovis Teixeira<br>bookmarks do X</div>
+    </header>
+
+    <section class="autoria" aria-label="Sobre o STASH">
+      <a class="autoria-photo" href="https://x.com/clovistx" target="_blank" rel="noopener" aria-label="Perfil de @clovistx no X">
+        <img src="img/clovis.jpg" width="96" height="96" alt="Foto de perfil de Clovis Teixeira (@clovistx) no X" />
+      </a>
+      <div class="autoria-body">
+        <span class="autoria-kicker">curadoria · conteúdo do X</span>
+        <a class="autoria-name" href="https://x.com/clovistx" target="_blank" rel="noopener">Clovis Teixeira <svg class="autoria-verified" viewBox="0 0 22 22" width="1em" height="1em" aria-label="Conta verificada no X" role="img" preserveAspectRatio="xMidYMid meet"><title>Conta verificada no X</title><path fill="currentColor" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.131-.634-.437-1.218-.882-1.687-.47-.445-1.053-.75-1.687-.882-.633-.13-1.29-.083-1.897.14-.273-.587-.704-1.086-1.245-1.44S11.647 1.62 11 1.604c-.646.017-1.273.213-1.813.568s-.969.854-1.24 1.44c-.608-.223-1.267-.272-1.902-.14-.635.13-1.22.436-1.69.882-.445.47-.749 1.055-.878 1.688-.13.633-.08 1.29.144 1.896-.587.274-1.087.705-1.443 1.245-.356.54-.555 1.17-.574 1.817.02.647.218 1.276.574 1.817.356.54.856.972 1.443 1.245-.224.606-.274 1.263-.144 1.896.13.634.433 1.218.877 1.688.47.443 1.054.747 1.687.878.633.132 1.29.084 1.897-.136.274.586.705 1.084 1.246 1.439.54.354 1.17.551 1.816.569.647-.016 1.276-.213 1.817-.567s.972-.854 1.245-1.44c.604.239 1.266.296 1.903.164.636-.132 1.22-.447 1.68-.907.46-.46.776-1.044.908-1.681s.075-1.299-.165-1.903c.586-.274 1.084-.705 1.439-1.246.354-.54.551-1.17.569-1.816z"/><path fill="#fff" d="M9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg> <i>·</i> <span>@clovistx</span></a>
+        <p class="autoria-line">O STASH é feito dos posts que eu salvo no meu X. Tudo o que você lê aqui passou primeiro pelos meus bookmarks.</p>
+      </div>
+      <a class="autoria-cta" href="https://x.com/clovistx" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        Seguir @clovistx no X
+      </a>
+    </section>
+
+    <section class="listen" id="papo" data-listen aria-label="Áudio da edição">
+      <button class="listen-btn" type="button" aria-label="Tocar áudio da edição" data-listen-btn>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.2-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/></svg>
+      </button>
+      <div class="listen-text">
+        <span class="listen-kicker"><i class="listen-dot" aria-hidden="true"></i><span data-listen-state>Ouça a edição</span> · 2:28</span>
+        <span class="listen-title">Um papo rápido sobre o que você salvou no fim de semana</span>
+      </div>
+      <div class="listen-wave" role="slider" tabindex="0" aria-label="Posição do áudio" aria-valuemin="0" aria-valuemax="148" aria-valuenow="0" aria-valuetext="0:00 de 2:28" data-listen-wave>
+        <div class="bars" aria-hidden="true"></div>
+        <div class="bars played" aria-hidden="true"></div>
+      </div>
+      <div class="listen-time"><span data-listen-cur>0:00</span><span class="sep">/</span><span data-listen-dur>2:28</span></div>
+      <audio preload="metadata" src="audio/stash-colega.mp3" data-listen-audio></audio>
+    </section>
+
+    <section class="lede">
+      <article class="lead">
+        <div class="kicker">capa · navegadores do zero · blood · playwright · @mynameisyahia · @thimorrowr · @benbykovski</div>
+        <h2>O fim de semana foi da linguagem Blood: um navegador de 26 MB sem Chromium, um Playwright reescrito e um gravador de tela de 350 KB</h2>
+        <p class="deck">Edição do fim de semana, com tudo o que você salvou desde sexta. A capa fica com a leva de ferramentas feitas na linguagem Blood; depois vêm um estúdio de games montado só com repositórios para agentes, a lição de que o prompt decide a animação 3D e o organograma de uma empresa de uma pessoa só. No Radar, a Bíblia em anime, um Porsche que nunca existiu e cinco modelos locais rodando juntos no Mac.</p>
+        <p class="byline">Posts de @mynameisyahia, @thimorrowr, @benbykovski e @Chetan_m_ · frame do vídeo do Blood Browser</p>
+        <p>A leva começou com o @mynameisyahia, que apresentou o Blood Browser, um navegador escrito do zero na linguagem Blood. São 26 MB, nenhuma linha de Chromium, um engine de JavaScript próprio e suporte a Playwright, Puppeteer e Selenium, tudo com licença MIT. Comparado a um Chromium headless enxuto, o time diz que ele é cerca de quatro vezes mais rápido e gasta 97% menos memória e 94% menos tempo de CPU.</p>
+        <p>A onda não parou nele. O @thimorrowr, um desenvolvedor de 15 anos, reescreveu o Playwright em Blood e batizou o resultado de Bloodwright: com driver de browser, test runner e MCP server próprios, ele rodou os mesmos 32 testes TypeScript em 523 ms e 63 MiB, contra 2.258 ms e 348 MiB do original. O MCP server foi pensado para coding agents, aceita até 32 ações numa única chamada e devolve só o que mudou na página, o que, segundo ele, cortou 95% dos dados numa tarefa de formulário.</p>
+        <p>Completam a leva o clot, do @benbykovski, um screen studio nativo para macOS de 350 KB com click-zoom suave, H.264 a 60 fps por hardware e um MCP server para que Codex e Claude Code gravem as próprias demos, e o bareweb, do @Chetan_m_, que responde ao Blood Browser com um navegador em Rust de 2,48 MB. Para quem roda agentes que navegam, a mensagem é clara: o Chromium deixou de ser a única opção para automação, e vale medir o custo dele no seu pipeline.</p>
+        <p class="cta"><a href="https://x.com/mynameisyahia/status/2136600291478798415">Blood Browser</a> · <a href="https://bloodbrowser.context.dev/">testar o browser</a> · <a href="https://x.com/thimorrowr/status/2136869712935924174">Bloodwright</a> · <a href="https://x.com/benbykovski/status/2136478423123996907">clot</a></p>
+      </article>
+      <div>
+        <figure>
+          <img src="img/bloodbrowser.jpg" alt="Frame vermelho do vídeo do Blood Browser com o número 3.8x faster em destaque e a comparação 3,8 segundos contra 14,5 segundos do Chrome headless num crawl de 933 páginas.">
+          <figcaption>No vídeo de lançamento, o Blood Browser fecha um crawl de 933 páginas 3,8 vezes mais rápido que o Chrome headless.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/clot.jpg" alt="Tela de apresentação do clot com uma gota vermelha no topo e a etiqueta de preço de 229 dólares de um gravador de tela tradicional.">
+          <figcaption>O clot troca gravadores Electron de US$ 229 por um binário de 350 KB.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="sec">
+      <span class="idx">02</span>
+      <h2>Estúdio de agentes</h2>
+      <span class="kicker">repositórios para fazer um jogo do zero ao trailer</span>
+    </div>
+
+    <section class="lede-grid">
+      <article class="story">
+        <div class="kicker">games · claude code · blender · three.js · @ainne_queen · @cryptowluha · @mengto</div>
+        <h3><a href="https://x.com/Ainne_Queen/status/2137288856588165269">Três listas salvas no fim de semana montam um estúdio de games inteiro em que cada cargo é um repositório para o seu agente</a></h3>
+        <p>A @Ainne_Queen reuniu 14 repositórios que levam um agente da tela em branco ao trailer, cada um com uma função de estúdio: diretor, dev de Unity, world builder, artista 3D, rigging, animação, NPCs que conversam, dublagem, trilha, efeitos sonoros, multiplayer, playtester e trailer. Entre eles estão o Claude Code Game Studios, o Unity MCP, o Infinigen, de Princeton, e o TRELLIS.2, da Microsoft. A provocação no fim do post resume o espírito: o único sem emprego nesse estúdio é você.</p>
+        <p>O @cryptowluha foi pelo mesmo caminho com 20 repositórios para fazer 3D com o Opus 5.6 no Claude Code, somando mais de 180 mil estrelas no GitHub. A lista vai do Blender MCP, com 41,4 mil estrelas, a geradores de mundos como o HunyuanWorld, renderizadores como o MoonRay, da DreamWorks, e ferramentas de foto para 3D como o VGGT e o Depth Anything 3.</p>
+        <p>Para a parte que costuma travar, que é fazer o personagem se mexer direito, o @MengTo separou quatro ferramentas: o Gait Motion gera ciclos de caminhada e corrida no Blender, incluindo a transição; o Scenario permite descrever o movimento em texto; o Motion Lab traz um dragão com 17 animações prontas para Three.js; e o Conceptual Smooth Rigging é uma skill de Blender que mantém a mão do personagem plantada enquanto ele pula um muro.</p>
+        <p class="cta"><a href="https://x.com/Ainne_Queen/status/2137288856588165269">14 repos da @Ainne_Queen</a> · <a href="https://x.com/cryptowluha/status/2136937897651773559">20 repos do @cryptowluha</a> · <a href="https://x.com/MengTo/status/2137122619698909310">animação com o @MengTo</a> · <a href="https://github.com/na-bey/gait-motion">Gait Motion</a></p>
+      </article>
+      <div>
+        <figure>
+          <img src="img/ainne.jpg" alt="Cena de jogo em terceira pessoa numa cidade de prédios de tijolo, com a mão do personagem em primeiro plano, do vídeo da lista de 14 repositórios.">
+          <figcaption>Do vídeo da @Ainne_Queen: o jogo que sai quando cada etapa do estúdio é um repositório.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/mengto.jpg" alt="Mosaico com quatro ferramentas de animação: um personagem em Blender, dragões do Motion Lab, a interface do Scenario e um orc com rig.">
+          <figcaption>As quatro ferramentas de animação que o @MengTo reuniu, do walk cycle ao rig completo.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="sec">
+      <span class="idx">03</span>
+      <h2>O setup decide</h2>
+      <span class="kicker">mesmo modelo, animação quebrada ou de console</span>
+    </div>
+
+    <section class="lede-grid">
+      <article class="story">
+        <div class="kicker">3d · animação · prompts · opus 5.6 · @maxt3chno · @lumesssss · @circlevang</div>
+        <h3><a href="https://x.com/maxt3chno/status/2137178032917930148">Sete regras de biomecânica separam a animação 3D que quebra a mão do personagem daquela que parece feita por um estúdio</a></h3>
+        <p>O @maxt3chno comparou lado a lado uma animação feita com prompt fraco e outra com o setup certo, e avisa que tanto faz se o modelo é o Astra 6.3, o Opus 5.6, o Neon ou o Fable: setup ruim gera mãos quebradas e quota desperdiçada. A receita dele tem sete passos, entre eles pedir que a IA estude a biomecânica da locomoção antes dos keyframes, definir cadência, passada e inclinação do tronco, impor limites anatômicos às articulações e usar IK para plantar os pés.</p>
+        <p>O último passo é o mais aproveitável fora do 3D: exigir checagens automáticas de foot sliding, juntas que estalam e continuidade do loop, ou seja, transformar o “parece errado” em teste. O @Lumesssss chegou à mesma conclusão por outro caminho, mostrando como a primeira versão de uma cena de snowboard parecia demo de PS1 e a última, com o mesmo Opus 5.6, parece jogo de US$ 70.</p>
+        <p>Para fechar o trio, o @CircleVang mostrou um jogo de corrida em que 12 prompts diferentes mudam completamente o resultado, e prometeu deixar todos eles nos comentários do post.</p>
+        <p class="cta"><a href="https://x.com/maxt3chno/status/2137178032917930148">as 7 regras do @maxt3chno</a> · <a href="https://x.com/Lumesssss/status/2137292080145662371">primeiro vs. último prompt</a> · <a href="https://x.com/CircleVang/status/2137049585134817516">12 prompts do @CircleVang</a></p>
+      </article>
+      <div>
+        <figure>
+          <img src="img/maxt3chno.jpg" alt="Dois guerreiros de armadura lado a lado em fundo escuro: à esquerda a animação gerada com prompt fraco, à direita a feita com o setup correto.">
+          <figcaption>Esquerda, prompt fraco; direita, setup com biomecânica e checagens automáticas.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/lumes.jpg" alt="Duas cenas de snowboard empilhadas: em cima a versão final com montanhas realistas, embaixo a primeira versão de polígonos simples.">
+          <figcaption>O antes e o depois do @Lumesssss: o mesmo Opus 5.6, com outro prompt.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="sec">
+      <span class="idx">04</span>
+      <h2>Empresa de um</h2>
+      <span class="kicker">o organograma de agentes do Greg Isenberg</span>
+    </div>
+
+    <section class="lede-grid">
+      <article class="story">
+        <div class="kicker">agentes · operação · job.md · @gregisenberg · @willdobrev</div>
+        <h3><a href="https://x.com/gregisenberg/status/2136465370194031005">Greg Isenberg desenha como uma pessoa toca uma empresa com cinco departamentos e 20 agentes, aprovando só cinco coisas</a></h3>
+        <p>Em seis slides, o @gregisenberg mostra como uma pessoa sozinha roda uma empresa de departamentos de agentes. Você começa numa caixa, desenha cinco departamentos que toda empresa tem, suporte, conteúdo, vendas, pesquisa e financeiro, e dá a cada agente uma única tarefa. Embaixo de cada departamento fica escrita a única coisa que ainda depende da sua aprovação.</p>
+        <p>O detalhe que transforma o desenho em método é o quinto passo: no começo você confere tudo, e vai conferindo menos à medida que cada departamento conquista sua confiança. A conta final é uma pessoa, cinco departamentos, 20 agentes e cinco aprovações.</p>
+        <p>Você também salvou a continuação, que o @WillDobrev recomendou dizendo que o post economiza alguns reais em consultoria. Nela, o Greg explica como monta um agente em cerca de 30 minutos: cola um prompt pedindo que o agente o entreviste, uma pergunta por vez, e no fim escreva um job.md com a missão, as tarefas, o que ele lê, o que não pode fazer, a agenda e como os dois vão saber que o trabalho está bom.</p>
+        <p class="cta"><a href="https://x.com/gregisenberg/status/2136465370194031005">o organograma</a> · <a href="https://x.com/gregisenberg/status/2136834481025925190">agente em 30 minutos</a> · <a href="https://x.com/WillDobrev/status/2136834778645066099">recomendação do @WillDobrev</a></p>
+      </article>
+      <div>
+        <figure>
+          <img src="img/greg.jpg" alt="Organograma em fundo branco com uma caixa amarela escrita you no topo e cinco departamentos abaixo, cada um com quatro agentes e uma caixa amarela de aprovação no fim.">
+          <figcaption>Uma pessoa, cinco departamentos, 20 agentes e cinco aprovações.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/gregq.jpg" alt="Slide com o prompt que pede ao agente para entrevistar você antes de assumir um trabalho e escrever um job.md.">
+          <figcaption>O prompt de entrevista que vira o job.md do agente.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="sec">
+      <span class="idx">05</span>
+      <h2>Radar</h2>
+      <span class="kicker">anime bíblico, carros que nunca existiram e IA local em conjunto</span>
+    </div>
+
+    <div class="classifieds radar2">
+      <div class="ad">
+        <div class="kicker">vídeo com ia · anime · claude · @celticmatheus</div>
+        <figure><img src="img/biblia.jpg" alt="Frame de anime com anciãos de barba reunidos à luz de vela numa sala de pedra, com legenda em inglês."></figure>
+        <h3>A Bíblia inteira virou um anime de três horas, feito com o Claude e por US$ 6 mil</h3>
+        <p>O @CelticMatheus compartilhou o projeto, que resume a Bíblia num anime de cerca de três horas produzido com o Claude, a um custo de US$ 6 mil, segundo o post. É o seu bookmark mais curtido do fim de semana e um bom termômetro de quanto o vídeo longo feito com IA ficou barato.</p>
+        <p class="cta"><a href="https://x.com/CelticMatheus/status/2136603621265469699">post do @CelticMatheus</a></p>
+      </div>
+
+      <div class="ad">
+        <div class="kicker">vídeo com ia · gpt-6.3 astra · @skunzu</div>
+        <figure><img src="img/skunzu.jpg" alt="Porsche GT3 R azul perseguindo carros de corrida numa estrada de montanha cercada de floresta."></figure>
+        <h3>Um Porsche GT3 R caça carros de corrida numa estrada de selva que nenhuma câmera filmou</h3>
+        <p>O @skunzu passou 24 horas com o GPT-6.3 Astra e mostrou o resultado: uma perseguição numa serra coberta de floresta, com cachoeira ao lado da pista, zebras vermelhas e brancas e o monte Fuji ao fundo. Ele mesmo admite que é difícil acreditar que tudo foi gerado por IA.</p>
+        <p class="cta"><a href="https://x.com/skunzu/status/2137269401187500504">vídeo do @skunzu</a></p>
+      </div>
+
+      <div class="ad">
+        <div class="kicker">ia local · mac · voz · open source · @anemll</div>
+        <figure><img src="img/anemll.jpg" alt="Tela de abertura azul-escura com o logotipo do ANEMLL Agent Host."></figure>
+        <h3>ANEMLL Agent Host ganha controle por voz e um conjunto de cinco modelos locais no mesmo Mac</h3>
+        <p>O @anemll criou o Agent Host para desenvolver apps iOS com agentes e agora juntou Whisper para fala, Gemma 4 para visão, EmbeddingGemma para busca semântica, Qwen4-35B para planejamento e um modelo fine-tuned para respostas rápidas. Tudo roda num único Mac, offline e sem custo de API, e o projeto é open source.</p>
+        <p class="cta"><a href="https://x.com/anemll/status/2137253140529557991">post do @anemll</a></p>
+      </div>
+
+      <div class="ad">
+        <div class="kicker">browser · rust · zero chromium · @chetan_m_</div>
+        <figure><img src="img/bareweb.jpg" alt="Gráfico do bareweb comparado ao Blood Browser, mostrando 1.77x faster na conversão de artigo para markdown."></figure>
+        <h3>bareweb responde ao Blood Browser com um navegador em Rust onze vezes menor</h3>
+        <p>O @Chetan_m_ lançou o bareweb, navegador escrito do zero em Rust, sem Chromium e sem dependências do crates.io. Pelos números dele, são 2,48 MB contra 27,46 MB do Blood Browser, conversão de artigo para markdown 1,77 vez mais rápida e crawl de 100 páginas 1,73 vez mais rápido.</p>
+        <p class="cta"><a href="https://x.com/Chetan_m_/status/2137153239997141039">post do @Chetan_m_</a></p>
+      </div>
+
+      <div class="ad">
+        <div class="kicker">games · opus 5.6 · debate · @lebunkerbtc</div>
+        <figure><img src="img/lebunker.jpg" alt="Jogo de corrida com um carro vermelho numa estrada de montanha nevada e o título Claude Opus 5.6 na tela."></figure>
+        <h3>Um jogo de corrida feito com o Opus 5.6 reacende o debate sobre o futuro da indústria de games</h3>
+        <p>O @LeBunkerBtc repostou um vídeo do @JulienBrevalun com um jogo de corrida identificado como feito com o Claude Opus 5.6 e cravou, em francês, que estamos assistindo ao fim da indústria de videogames. A frase é exagerada, mas os mais de 4 mil likes mostram que o assunto mexeu com muita gente.</p>
+        <p class="cta"><a href="https://x.com/LeBunkerBtc/status/2137212996241764446">post do @LeBunkerBtc</a></p>
+      </div>
+
+      <div class="ad">
+        <div class="kicker">three.js · webgl · rally · @threejs</div>
+        <figure><img src="img/rally.jpg" alt="Carro de rali azul antigo em close, de um jogo feito em Three.js."></figure>
+        <h3>A conta oficial do Three.js destacou o 1300 Rally, um jogo de rali que roda direto no navegador</h3>
+        <p>O @threejs compartilhou o vídeo do 1300 Rally, um jogo de rali com carro clássico que dá para abrir no navegador. É uma boa referência do que o WebGL entrega hoje em física e acabamento sem instalar nada.</p>
+        <p class="cta"><a href="https://x.com/threejs/status/2136443448530268262">post do @threejs</a> · <a href="https://1300rally.xyz/">jogar o 1300 Rally</a></p>
+      </div>
+    </div>
+
+    <div class="sec">
+      <span class="idx">06</span>
+      <h2>Hora do Hands-on</h2>
+      <span class="kicker">três testes de dez minutos</span>
+    </div>
+
+    <div class="classifieds handson">
+      <div class="ad">
+        <div class="kicker">teste 1 · browser sem chromium</div>
+        <h3>Rode um script de Playwright que você já tem contra o Blood Browser e meça tempo e memória</h3>
+        <p>Pegue um teste ou scraper pequeno que hoje usa o Chromium headless, siga as instruções em bloodbrowser.context.dev e aponte o mesmo script para o Blood Browser. Anote tempo total e pico de memória nos dois casos e veja se algum seletor ou página quebra no caminho.</p>
+      </div>
+      <div class="ad">
+        <div class="kicker">teste 2 · animação com checagem</div>
+        <h3>Peça ao seu agente um walk cycle em Three.js usando as sete regras do @maxt3chno</h3>
+        <p>Cole as sete regras no prompt, peça um personagem simples caminhando em loop e exija que o agente escreva também as checagens de foot sliding e de continuidade do loop. Depois repita com um prompt curto, sem as regras, e compare os dois resultados lado a lado.</p>
+      </div>
+      <div class="ad">
+        <div class="kicker">teste 3 · job.md em 30 minutos</div>
+        <h3>Use o prompt de entrevista do Greg Isenberg para escrever o job.md de uma tarefa que você repete toda semana</h3>
+        <p>Escolha uma rotina real, como triar e-mails de suporte ou montar um relatório, cole o prompt e responda às perguntas uma por vez. No fim, revise o job.md gerado, principalmente o que o agente não pode fazer e como vocês vão saber que o trabalho está bom.</p>
+      </div>
+    </div>
+    <footer>
+      <span>ed. 104 · 28 dez 2026 · 19 bookmarks</span>
+      <a class="badge-x" href="https://x.com/clovistx" target="_blank" rel="noopener"><i aria-hidden="true"></i>bookmarks de <b>@clovistx</b></a>
+      <label class="ed-nav">
+        <span>ed.</span>
+        <select data-editions aria-label="Edição">
+            <option value="2026-12-28" selected>104 · 28 dez 2026</option>
+            <option value="2026-12-25">103 · 25 dez 2026</option>
+            <option value="2026-12-24">102 · 24 dez 2026</option>
+            <option value="2026-12-23">101 · 23 dez 2026</option>
+            <option value="2026-12-22">100 · 22 dez 2026</option>
+            <option value="2026-12-21">99 · 21 dez 2026</option>
+            <option value="2026-12-18">98 · 18 dez 2026</option>
+            <option value="2026-12-17">97 · 17 dez 2026</option>
+            <option value="2026-12-16">96 · 16 dez 2026</option>
+            <option value="2026-12-15">95 · 15 dez 2026</option>
+            <option value="2026-12-14">94 · 14 dez 2026</option>
+            <option value="2026-12-11">93 · 11 dez 2026</option>
+            <option value="2026-12-10">92 · 10 dez 2026</option>
+            <option value="2026-12-09">91 · 09 dez 2026</option>
+            <option value="2026-12-08">90 · 08 dez 2026</option>
+            <option value="2026-12-07">89 · 07 dez 2026</option>
+            <option value="2026-12-04">88 · 04 dez 2026</option>
+            <option value="2026-12-03">87 · 03 dez 2026</option>
+            <option value="2026-12-02">86 · 02 dez 2026</option>
+            <option value="2026-12-01">85 · 01 dez 2026</option>
+            <option value="2026-11-30">84 · 30 nov 2026</option>
+            <option value="2026-11-27">83 · 27 nov 2026</option>
+            <option value="2026-11-26">82 · 26 nov 2026</option>
+            <option value="2026-11-25">81 · 25 nov 2026</option>
+            <option value="2026-11-24">80 · 24 nov 2026</option>
+            <option value="2026-11-23">79 · 23 nov 2026</option>
+            <option value="2026-11-22">78 · 22 nov 2026</option>
+            <option value="2026-11-21">77 · 21 nov 2026</option>
+            <option value="2026-11-20">76 · 20 nov 2026</option>
+            <option value="2026-11-19">75 · 19 nov 2026</option>
+            <option value="2026-11-18">74 · 18 nov 2026</option>
+            <option value="2026-11-17">73 · 17 nov 2026</option>
+            <option value="2026-11-16">72 · 16 nov 2026</option>
+            <option value="2026-11-15">71 · 15 nov 2026</option>
+            <option value="2026-11-14">70 · 14 nov 2026</option>
+            <option value="2026-11-13">69 · 13 nov 2026</option>
+            <option value="2026-11-12">68 · 12 nov 2026</option>
+            <option value="2026-11-11">67 · 11 nov 2026</option>
+            <option value="2026-11-10">66 · 10 nov 2026</option>
+            <option value="2026-11-09">65 · 09 nov 2026</option>
+            <option value="2026-11-08">64 · 08 nov 2026</option>
+            <option value="2026-11-07">63 · 07 nov 2026</option>
+            <option value="2026-11-06">62 · 06 nov 2026</option>
+            <option value="2026-11-05">61 · 05 nov 2026</option>
+            <option value="2026-11-04">60 · 04 nov 2026</option>
+            <option value="2026-11-03">59 · 03 nov 2026</option>
+            <option value="2026-11-02">58 · 02 nov 2026</option>
+            <option value="2026-11-01">57 · 01 nov 2026</option>
+            <option value="2026-10-31">56 · 31 out 2026</option>
+            <option value="2026-10-30">55 · 30 out 2026</option>
+            <option value="2026-10-29">54 · 29 out 2026</option>
+            <option value="2026-10-28">53 · 28 out 2026</option>
+            <option value="2026-10-27">52 · 27 out 2026</option>
+            <option value="2026-10-25">51 · 25 out 2026</option>
+            <option value="2026-10-24">50 · 24 out 2026</option>
+            <option value="2026-10-23">49 · 23 out 2026</option>
+            <option value="2026-10-22">48 · 22 out 2026</option>
+            <option value="2026-10-21">47 · 21 out 2026</option>
+            <option value="2026-10-20">46 · 20 out 2026</option>
+            <option value="2026-10-19">45 · 19 out 2026</option>
+            <option value="2026-10-17">44 · 17 out 2026</option>
+            <option value="2026-10-16">43 · 16 out 2026</option>
+            <option value="2026-10-15">42 · 15 out 2026</option>
+            <option value="2026-10-14">41 · 14 out 2026</option>
+            <option value="2026-10-13">40 · 13 out 2026</option>
+            <option value="2026-10-12">39 · 12 out 2026</option>
+            <option value="2026-10-11">38 · 11 out 2026</option>
+            <option value="2026-10-10">37 · 10 out 2026</option>
+            <option value="2026-10-09">36 · 09 out 2026</option>
+            <option value="2026-10-08">35 · 08 out 2026</option>
+            <option value="2026-10-06">34 · 06 out 2026</option>
+            <option value="2026-10-04">33 · 04 out 2026</option>
+            <option value="2026-10-02">32 · 02 out 2026</option>
+            <option value="2026-10-01">31 · 01 out 2026</option>
+            <option value="2026-09-30">30 · 30 set 2026</option>
+            <option value="2026-09-29">29 · 29 set 2026</option>
+            <option value="2026-09-28">28 · 28 set 2026</option>
+            <option value="2026-09-25">27 · 25 set 2026</option>
+            <option value="2026-09-24">26 · 24 set 2026</option>
+            <option value="2026-09-23">25 · 23 set 2026</option>
+            <option value="2026-09-22">24 · 22 set 2026</option>
+            <option value="2026-09-21">23 · 21 set 2026</option>
+            <option value="2026-09-20">22 · 20 set 2026</option>
+            <option value="2026-09-19">21 · 19 set 2026</option>
+            <option value="2026-09-18">20 · 18 set 2026</option>
+            <option value="2026-09-17">19 · 17 set 2026</option>
+            <option value="2026-09-16">18 · 16 set 2026</option>
+            <option value="2026-09-15">17 · 15 set 2026</option>
+            <option value="2026-09-12">16 · 12 set 2026</option>
+            <option value="2026-09-11">15 · 11 set 2026</option>
+            <option value="2026-09-10">14 · 10 set 2026</option>
+            <option value="2026-09-09">13 · 09 set 2026</option>
+            <option value="2026-09-08">12 · 08 set 2026</option>
+            <option value="2026-09-07">11 · 07 set 2026</option>
+            <option value="2026-09-06">10 · 06 set 2026</option>
+            <option value="2026-09-05">09 · 05 set 2026</option>
+            <option value="2026-09-04">08 · 04 set 2026</option>
+            <option value="2026-09-03">07 · 03 set 2026</option>
+            <option value="2026-09-02">06 · 02 set 2026</option>
+            <option value="2026-09-01">05 · 01 set 2026</option>
+            <option value="2026-08-31">04 · 31 ago 2026</option>
+            <option value="2026-08-29">03 · 29 ago 2026</option>
+            <option value="2026-08-28">02 · 28 ago 2026</option>
+            <option value="2026-08-27">01 · 27 ago 2026</option>
+        </select>
+      </label>
+      <a class="arquivo" href="../arquivo.html">arquivo</a>
+      <a class="arquivo" href="../assinar/">assinar</a>
+    </footer>
+  </div>
+  <script>
+  (function () {
+    var root = document.querySelector("[data-listen]");
+    if (!root) return;
+    var audio = root.querySelector("[data-listen-audio]");
+    var btn = root.querySelector("[data-listen-btn]");
+    var wave = root.querySelector("[data-listen-wave]");
+    var cur = root.querySelector("[data-listen-cur]");
+    var dur = root.querySelector("[data-listen-dur]");
+    var state = root.querySelector("[data-listen-state]");
+    var peaks = [100,83,72,64,82,74,73,88,71,57,65,79,62,67,75,66,64,79,72,86,77,80,74,88,59,78,59,78,78,65,68,68,86,72,64,82,69,76,75,64,73,68,73,65,85,70,48,74,58,78,70,74,62,59,70,68,81,67,65,71,70,79,68,68,63,66,71,69,65,67,76,47];
+    wave.querySelectorAll(".bars").forEach(function (el) {
+      el.innerHTML = peaks.map(function (h) { return '<i style="height:' + h + '%"></i>'; }).join("");
+    });
+    var total = 147.88;
+    function fmt(t) { t = Math.max(0, Math.floor(t)); return Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0"); }
+    function fmtTotal(t) { t = Math.round(t); return Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0"); }
+    function paint(t) {
+      var p = total ? Math.min(1, t / total) : 0;
+      root.style.setProperty("--p", (p * 100).toFixed(3) + "%");
+      cur.textContent = fmt(t);
+      wave.setAttribute("aria-valuenow", Math.floor(t));
+      wave.setAttribute("aria-valuetext", fmt(t) + " de " + fmtTotal(total));
+    }
+    function setPlaying(on) {
+      root.classList.toggle("is-playing", on);
+      btn.setAttribute("aria-label", on ? "Pausar áudio da edição" : "Tocar áudio da edição");
+      state.textContent = on ? "Tocando" : (audio.currentTime > 0 && !audio.ended ? "Pausado" : "Ouça a edição");
+    }
+    audio.addEventListener("loadedmetadata", function () {
+      if (isFinite(audio.duration)) { total = audio.duration; dur.textContent = fmtTotal(total); wave.setAttribute("aria-valuemax", Math.round(total)); }
+    });
+    audio.addEventListener("timeupdate", function () { if (!dragging) paint(audio.currentTime); });
+    audio.addEventListener("play", function () { setPlaying(true); });
+    audio.addEventListener("pause", function () { setPlaying(false); });
+    audio.addEventListener("ended", function () { audio.currentTime = 0; paint(0); setPlaying(false); });
+    btn.addEventListener("click", function () { audio.paused ? audio.play() : audio.pause(); });
+    function seek(t) { t = Math.max(0, Math.min(total, t)); audio.currentTime = t; paint(t); if (!root.classList.contains("is-playing")) state.textContent = t > 0 ? "Pausado" : "Ouça a edição"; }
+    var dragging = false;
+    function posToTime(e) { var r = wave.getBoundingClientRect(); return ((e.clientX - r.left) / r.width) * total; }
+    wave.addEventListener("pointerdown", function (e) {
+      dragging = true; root.classList.add("is-seeking");
+      wave.setPointerCapture(e.pointerId); paint(Math.max(0, Math.min(total, posToTime(e))));
+    });
+    wave.addEventListener("pointermove", function (e) { if (dragging) paint(Math.max(0, Math.min(total, posToTime(e)))); });
+    function endDrag(e) { if (!dragging) return; dragging = false; root.classList.remove("is-seeking"); seek(posToTime(e)); }
+    wave.addEventListener("pointerup", endDrag);
+    wave.addEventListener("pointercancel", function () { dragging = false; root.classList.remove("is-seeking"); paint(audio.currentTime); });
+    wave.addEventListener("keydown", function (e) {
+      var t = audio.currentTime, k = e.key;
+      if (k === "ArrowRight" || k === "ArrowUp") t += 5;
+      else if (k === "ArrowLeft" || k === "ArrowDown") t -= 5;
+      else if (k === "PageUp") t += 15;
+      else if (k === "PageDown") t -= 15;
+      else if (k === "Home") t = 0;
+      else if (k === "End") t = total;
+      else if (k === " " || k === "Enter") { e.preventDefault(); btn.click(); return; }
+      else return;
+      e.preventDefault(); seek(t);
+    });
+    paint(0);
+  })();
+  </script>
+  <script src="../editions.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "600ff9f9f66a4d1caf36727797127821"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>
